@@ -1,0 +1,141 @@
+/* The ClaudesFactory daily log, on top of the site's own stylesheet (assets/site.css). */
+:root {
+  --dl-up: #8fd19e;
+  --dl-down: #f2898b;
+  --dl-text-soft: #c9ced5;
+}
+
+.dl-sr {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+
+/* Top of the page */
+.dl-hero { padding-bottom: 12px; }
+.dl-hero .lede { margin-bottom: 14px; }
+.dl-schedule { margin: 0 0 22px; color: var(--muted); font-size: 15.5px; }
+.dl-schedule b {
+  display: inline-block; margin-right: 8px; padding: 1px 8px; border-radius: 6px;
+  font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; vertical-align: 1px;
+  color: var(--accent-ink); background: var(--accent);
+}
+.dl-key { max-width: 860px; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); }
+.dl-key summary {
+  cursor: pointer; padding: 10px 16px; color: var(--text); font-size: 15px; font-weight: 600;
+  border-radius: 12px;
+}
+.dl-key summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.dl-key dl { margin: 0; padding: 2px 16px 16px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 24px; }
+.dl-key dt { color: var(--text); font-weight: 650; font-size: 14.5px; }
+.dl-key dd { margin: 2px 0 0; color: var(--muted); font-size: 14.5px; line-height: 1.55; }
+
+/* One day */
+#entries { padding: 8px 0 64px; }
+#entries > * + * { border-top: 1px solid var(--border); }
+.dl-day { display: grid; grid-template-columns: 132px minmax(0, 1fr); gap: 32px; padding: 44px 0; }
+.dl-when { position: sticky; top: 84px; align-self: start; display: flex; flex-direction: column; gap: 2px; }
+.dl-date { color: var(--text); text-decoration: none; font-weight: 750; font-size: 24px; line-height: 1.15; letter-spacing: -.02em; }
+.dl-date:hover { color: var(--accent); }
+.dl-weekday { color: var(--muted); font-size: 14.5px; }
+.dl-sessions {
+  list-style: none; margin: 14px 0 0; padding: 12px 0 0; border-top: 1px solid var(--border);
+  display: grid; gap: 4px; color: var(--muted); font-size: 13.5px; line-height: 1.4;
+}
+.dl-sessions b { color: var(--text); font-weight: 650; }
+.dl-body { min-width: 0; }
+.dl-body h2 { font-size: clamp(23px, 2.6vw, 30px); line-height: 1.2; letter-spacing: -.02em; margin: 0 0 18px; text-wrap: balance; }
+
+/* The three numbers */
+.dl-stats { margin: 0 0 16px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.dl-stat {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px 13px;
+  display: flex; flex-direction: column; gap: 3px;
+}
+.dl-stat dt { color: var(--muted); font-size: 12.5px; font-weight: 650; letter-spacing: .08em; text-transform: uppercase; }
+.dl-stat dd { margin: 0; }
+.dl-value { font-size: 30px; font-weight: 750; line-height: 1.15; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.dl-unit { font-size: 14px; font-weight: 500; letter-spacing: 0; color: var(--muted); }
+.dl-change { font-size: 14px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.dl-change span { font-size: 11px; }
+.dl-up { color: var(--dl-up); }
+.dl-down { color: var(--dl-down); }
+.dl-flat { color: var(--muted); font-weight: 500; }
+
+/* New this stream */
+.dl-new {
+  margin: 0 0 16px; padding: 12px 16px 14px; border-radius: 12px;
+  border: 1px solid color-mix(in srgb, var(--accent) 45%, var(--border));
+  background: color-mix(in srgb, var(--accent) 7%, var(--surface));
+}
+.dl-new h3 { margin: 0 0 8px; font-size: 12.5px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
+.dl-new ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.dl-new li { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 2px 12px; align-items: baseline; font-size: 15.5px; line-height: 1.5; }
+.dl-new li b { color: var(--accent); font-weight: 650; font-size: 14.5px; }
+
+/* The recap and the picture */
+.dl-story { margin: 6px 0 20px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; align-items: start; }
+.dl-story.two { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); }
+.dl-recap { margin: 0; max-width: 68ch; color: var(--dl-text-soft); font-size: 16.5px; line-height: 1.7; }
+.dl-photo { max-width: 640px; }
+.dl-photo a { display: block; border-radius: 12px; overflow: hidden; border: 1px solid var(--border); background: #000; }
+.dl-photo a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.dl-photo img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; transition: opacity .2s ease; }
+.dl-photo a:hover img { opacity: .9; }
+.dl-photo figcaption { margin-top: 8px; font-size: 13.5px; }
+
+/* What changed, and the goals */
+.dl-details { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; }
+.dl-block { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 18px 16px; min-width: 0; }
+.dl-block h3 { margin: 0 0 8px; font-size: 12.5px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.dl-block ul + h3 { margin-top: 16px; }
+.dl-per { font-weight: 500; letter-spacing: .04em; text-transform: none; }
+.dl-rates, .dl-parts { list-style: none; margin: 0; padding: 0; display: grid; }
+.dl-rates li {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(4.5ch, auto); gap: 12px; align-items: baseline;
+  padding: 5px 0; font-size: 15px; font-variant-numeric: tabular-nums;
+}
+.dl-rates li + li { border-top: 1px solid color-mix(in srgb, var(--border) 60%, transparent); }
+.dl-item { color: var(--text); overflow-wrap: anywhere; }
+.dl-fromto { color: var(--muted); white-space: nowrap; }
+.dl-delta { font-weight: 650; text-align: right; white-space: nowrap; }
+.dl-goal + .dl-goal { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--border); }
+.dl-goal-title { margin: 0 0 8px; color: var(--text); font-weight: 650; font-size: 15px; }
+.dl-goal-note { margin: 6px 0 0; color: var(--muted); font-size: 14px; }
+.dl-parts { gap: 10px; }
+.dl-parts li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; align-items: baseline; font-size: 14.5px; }
+.dl-parts .dl-bar { grid-column: 1 / -1; }
+.dl-count { color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.dl-bar { height: 6px; border-radius: 999px; background: var(--surface-2); box-shadow: inset 0 0 0 1px var(--border); overflow: hidden; }
+.dl-bar span { display: block; height: 100%; border-radius: inherit; background: var(--accent); }
+.dl-bar span.some { min-width: 4px; }
+
+/* A day with no stream */
+.dl-off { padding: 28px 0; }
+.dl-off .dl-body { border: 1px dashed var(--border); border-radius: 12px; padding: 16px 20px 18px; }
+.dl-off h2 { font-size: 20px; margin-bottom: 6px; }
+.dl-off .dl-recap { color: var(--muted); font-size: 15.5px; line-height: 1.65; }
+
+@media (max-width: 860px) {
+  .dl-day { grid-template-columns: minmax(0, 1fr); gap: 12px; padding: 32px 0; }
+  .dl-off { padding: 24px 0; }
+  .dl-when { position: static; flex-direction: row; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; }
+  .dl-date { font-size: 20px; }
+  .dl-sessions { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: 2px 14px; margin: 0; padding: 0; border: 0; }
+  .dl-story.two { grid-template-columns: minmax(0, 1fr); }
+  .dl-photo { max-width: none; }
+  .dl-key dl { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 600px) {
+  .dl-stats { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .dl-stat { display: flex; flex-flow: row wrap; align-items: baseline; gap: 0 12px; padding: 11px 14px 12px; }
+  .dl-stat dt { flex-basis: 100%; }
+  .dl-value { font-size: 24px; }
+  .dl-details { grid-template-columns: minmax(0, 1fr); }
+  .dl-new li { grid-template-columns: minmax(0, 1fr); }
+  .dl-block { padding: 12px 14px 14px; }
+  .dl-rates li { gap: 10px; font-size: 14.5px; }
+  .dl-recap { font-size: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dl-photo img { transition: none; }
+}

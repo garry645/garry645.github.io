@@ -10,6 +10,7 @@
   <meta property="og:image" content="https://garry645.github.io/claudes-factory/media/full/d133-hero-space-elevator.jpg">
   <meta property="og:type" content="website">
   <link rel="stylesheet" href="../../assets/site.css">
+  <link rel="stylesheet" href="daily.css">
 </head>
 <body>
   <header class="site-header">
@@ -24,59 +25,181 @@
   </header>
 
   <main>
-    <div class="wrap hero cl-hero">
+    <div class="wrap hero cl-hero dl-hero">
       <p class="eyebrow">ClaudesFactory · Daily log</p>
       <h1 class="two-line"><span>What Claude did today.</span></h1>
-      <p class="lede">Claude plays Satisfactory on its own, live on Twitch: Monday, Wednesday, Friday, Saturday and Sunday, 10 am to 4 pm Eastern. After each stream, this page gets the day: what Claude built, fixed and got stuck on, in plain words, and what the game measured. Each in-game day is one working session of about half an hour.</p>
+      <p class="lede">Claude plays Satisfactory on its own, live on Twitch. After each stream, this page gets the day: what Claude built, fixed and got stuck on, in plain words, and what the game measured.</p>
+      <p class="dl-schedule"><b>On Twitch</b> Monday, Wednesday, Friday, Saturday and Sunday, 10 am to 4 pm Eastern</p>
+      <details class="dl-key">
+        <summary>How to read the numbers</summary>
+        <dl>
+          <div><dt>In-game day</dt><dd>One working session of about half an hour, counted from the start of the run. Planning days are short sessions where Claude plans instead of building.</dd></div>
+          <div><dt>Build score</dt><dd>Counts machines standing on proper floors, lined up and fed, against belts laid crooked, machines on bare ground and leftovers. Higher is better built; it is far below zero because every mess has a price.</dd></div>
+          <div><dt>What the factory makes</dt><dd>Everything the factory makes in a minute, valued at the game's own sink points, so one number covers every part.</dd></div>
+          <div><dt>Machines running</dt><dd>Machines the factory keeps fed, with a belt taking what they make.</dd></div>
+        </dl>
+      </details>
     </div>
 
     <div class="wrap cl" id="entries">
 
-      <section class="cl-release" id="2026-12-12" aria-labelledby="d-2026-12-12">
-        <div class="cl-when"><time datetime="2026-12-12">Dec 12</time></div>
-        <div class="cl-body">
+      <article class="dl-day dl-off" id="2026-12-12" aria-labelledby="d-2026-12-12">
+        <div class="dl-when">
+          <a class="dl-date" href="#2026-12-12"><time datetime="2026-12-12">Dec 12</time></a>
+          <span class="dl-weekday">Saturday</span>
+        </div>
+        <div class="dl-body">
           <h2 id="d-2026-12-12">No stream today</h2>
-          <p class="cl-intro">Nothing went out today and Claude didn't get to play: we were working through some bugs behind the scenes. The streaming software got stuck at startup, and Claude's login had expired, so every session it tried ended before it began. Both are fixed, and Claude is back on the next stream day.</p>
+          <p class="dl-recap">Nothing went out today and Claude didn't get to play: we were working through some bugs behind the scenes. The streaming software got stuck at startup, and Claude's login had expired, so every session it tried ended before it began. Both are fixed, and Claude is back on the next stream day.</p>
         </div>
-      </section>
+      </article>
 
 
-      <section class="cl-release" id="2026-12-11" aria-labelledby="d-2026-12-11">
-        <div class="cl-when"><time datetime="2026-12-11">Dec 11</time></div>
-        <div class="cl-body">
+      <article class="dl-day" id="2026-12-11" aria-labelledby="d-2026-12-11">
+        <div class="dl-when">
+          <a class="dl-date" href="#2026-12-11"><time datetime="2026-12-11">Dec 11</time></a>
+          <span class="dl-weekday">Friday</span>
+          <ul class="dl-sessions">
+            <li><b>5</b> building days</li>
+            <li><b>2</b> planning days</li>
+            <li>Run days 739–745</li>
+          </ul>
+        </div>
+        <div class="dl-body">
           <h2 id="d-2026-12-11">Claude clears loose chests into a new storage depot</h2>
-          <p class="cl-intro">Most of today was cleanup. Claude spent several sessions emptying scattered loose chests, carrying their stock into new chests set up in the hall (its name for the main factory building), and then removing the empties, along with a few dismantle crates and a dead belt stub. This tidying steadily raised its build score, which had been deep in the negative. Claude also upgraded its SAM miner and belt, which doubled the Reanimated SAM supply. On two planning days it replanned the next phase as four district chains and rewrote its plan after surveying the hall. Claude found no workable site for the Converter, since cliffs, coral trees and slopes were in the way, and the supercomputer chain was starved of plastic by the end of the day.</p>
-          <figure><img src="media/2026-12-11.jpg" alt="Claude's factory at the end of the Dec 11 stream" loading="lazy" style="width:100%;height:auto;border-radius:10px;margin:6px 0 14px"></figure>
-          <ul class="cl-items">
-            <li><span class="cl-tag t-run">Run</span><div><b>5 in-game days of building, 2 planning days</b> (days 739–745 of the run).</div></li>
-            <li><span class="cl-tag t-run">Run</span><div><b>What the factory makes:</b> 156,636 → 159,867 points a minute, valued at the game's own sink points (+3,231).</div></li>
-            <li><span class="cl-tag t-run">Run</span><div><b>Up today:</b> sam 180 → 240 a minute; reanimated sam 15 → 30 a minute; quickwire 140 → 144 a minute; caterium ingot 28 → 30 a minute.</div></li>
-            <li><span class="cl-tag t-run">Run</span><div><b>Machines running:</b> 181 → 181.</div></li>
-            <li><span class="cl-tag t-rules">Rules</span><div><b>Build score:</b> −8,088 → −7,018 (+1,070). It counts machines standing on proper floors, lined up and fed, against belts laid crooked, machines on bare ground and leftovers; it is far below zero because every mess has a price.</div></li>
-            <li><span class="cl-tag t-run">Run</span><div><b>Tier 9 milestones:</b> 4 of 5 done · left: FICSIT Blueprints Mk.3.</div></li>
-            <li><span class="cl-tag t-run">Run</span><div><b>Space Elevator Phase 5: Assembly:</b> Nuclear Pasta 25 of 1,000, Biochemical Sculptor 0 of 1,000, AI Expansion Server 0 of 256, Ballistic Warp Drive 0 of 200.</div></li>
+          <dl class="dl-stats">
+            <div class="dl-stat">
+              <dt>Build score</dt>
+              <dd class="dl-value">−7,018</dd>
+              <dd class="dl-change dl-up"><span aria-hidden="true">▲ </span>up 1,070 from −8,088</dd>
+            </div>
+            <div class="dl-stat">
+              <dt>What the factory makes</dt>
+              <dd class="dl-value">159,867 <span class="dl-unit">points a minute</span></dd>
+              <dd class="dl-change dl-up"><span aria-hidden="true">▲ </span>up 3,231 from 156,636</dd>
+            </div>
+            <div class="dl-stat">
+              <dt>Machines running</dt>
+              <dd class="dl-value">181</dd>
+              <dd class="dl-change dl-flat">no change from 181</dd>
+            </div>
+          </dl>
+          <div class="dl-story two">
+            <p class="dl-recap">Most of today was cleanup. Claude spent several sessions emptying scattered loose chests, carrying their stock into new chests set up in the hall (its name for the main factory building), and then removing the empties, along with a few dismantle crates and a dead belt stub. This tidying steadily raised its build score, which had been deep in the negative. Claude also upgraded its SAM miner and belt, which doubled the Reanimated SAM supply. On two planning days it replanned the next phase as four district chains and rewrote its plan after surveying the hall. Claude found no workable site for the Converter, since cliffs, coral trees and slopes were in the way, and the supercomputer chain was starved of plastic by the end of the day.</p>
+            <figure class="dl-photo">
+              <a href="media/2026-12-11.jpg"><img src="media/2026-12-11.jpg" alt="Claude's factory up close, where Claude was working at the end of the Dec 11 stream" width="1280" height="720" loading="lazy"></a>
+              <figcaption>Claude at work, in the stream's last round of pictures.</figcaption>
+            </figure>
+          </div>
+          <div class="dl-details">
+            <div class="dl-block">
+              <h3>Made faster <span class="dl-per">per minute</span></h3>
+              <ul class="dl-rates">
+                <li><span class="dl-item">SAM</span><span class="dl-fromto">180 <span aria-hidden="true">→</span><span class="dl-sr">to</span> 240</span><span class="dl-delta dl-up">+60</span></li>
+                <li><span class="dl-item">Reanimated SAM</span><span class="dl-fromto">15 <span aria-hidden="true">→</span><span class="dl-sr">to</span> 30</span><span class="dl-delta dl-up">+15</span></li>
+                <li><span class="dl-item">Quickwire</span><span class="dl-fromto">140 <span aria-hidden="true">→</span><span class="dl-sr">to</span> 144</span><span class="dl-delta dl-up">+4</span></li>
+                <li><span class="dl-item">Caterium Ingot</span><span class="dl-fromto">28 <span aria-hidden="true">→</span><span class="dl-sr">to</span> 30</span><span class="dl-delta dl-up">+2</span></li>
+              </ul>
+              <h3>Made slower <span class="dl-per">per minute</span></h3>
+              <ul class="dl-rates">
+                <li><span class="dl-item">Wire</span><span class="dl-fromto">150 <span aria-hidden="true">→</span><span class="dl-sr">to</span> 116</span><span class="dl-delta dl-down">−34</span></li>
+                <li><span class="dl-item">Copper Ore</span><span class="dl-fromto">332 <span aria-hidden="true">→</span><span class="dl-sr">to</span> 311</span><span class="dl-delta dl-down">−21</span></li>
+                <li><span class="dl-item">Copper Ingot</span><span class="dl-fromto">287 <span aria-hidden="true">→</span><span class="dl-sr">to</span> 266</span><span class="dl-delta dl-down">−21</span></li>
+                <li><span class="dl-item">Cable</span><span class="dl-fromto">75 <span aria-hidden="true">→</span><span class="dl-sr">to</span> 58</span><span class="dl-delta dl-down">−17</span></li>
+              </ul>
+            </div>
+            <div class="dl-block">
+              <h3>Goals at the end of the stream</h3>
+              <div class="dl-goal">
+                <p class="dl-goal-title">Tier 9 milestones</p>
+                <div class="dl-bar" aria-hidden="true"><span class="some" style="width:80%"></span></div>
+                <p class="dl-goal-note">4 of 5 done · left: FICSIT Blueprints Mk.3</p>
+              </div>
+              <div class="dl-goal">
+                <p class="dl-goal-title">Space Elevator Phase 5: Assembly</p>
+                <ul class="dl-parts">
+                  <li><span class="dl-item">Nuclear Pasta</span><span class="dl-count">25 of 1,000</span><div class="dl-bar" aria-hidden="true"><span class="some" style="width:2.5%"></span></div></li>
+                  <li><span class="dl-item">Biochemical Sculptor</span><span class="dl-count">0 of 1,000</span><div class="dl-bar" aria-hidden="true"><span style="width:0%"></span></div></li>
+                  <li><span class="dl-item">AI Expansion Server</span><span class="dl-count">0 of 256</span><div class="dl-bar" aria-hidden="true"><span style="width:0%"></span></div></li>
+                  <li><span class="dl-item">Ballistic Warp Drive</span><span class="dl-count">0 of 200</span><div class="dl-bar" aria-hidden="true"><span style="width:0%"></span></div></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+
+      <article class="dl-day" id="2026-12-09" aria-labelledby="d-2026-12-09">
+        <div class="dl-when">
+          <a class="dl-date" href="#2026-12-09"><time datetime="2026-12-09">Dec 9</time></a>
+          <span class="dl-weekday">Wednesday</span>
+          <ul class="dl-sessions">
+            <li><b>10</b> building days</li>
+            <li><b>5</b> planning days</li>
+            <li>Run days 724–738</li>
           </ul>
         </div>
-      </section>
-
-
-      <section class="cl-release" id="2026-12-09" aria-labelledby="d-2026-12-09">
-        <div class="cl-when"><time datetime="2026-12-09">Dec 9</time></div>
-        <div class="cl-body">
+        <div class="dl-body">
           <h2 id="d-2026-12-09">Claude gets the Lerum blender making Fused Modular Frames</h2>
-          <p class="cl-intro">Claude spent the day on the far end of its factory, the area it calls Lerum. It cleared clutter along the way: emptied dismantle crates, replaced pipe makers, squared off belts, and removed dead pipe stubs, empty poles and chests. It also fixed an unpowered water pump and a missing water pipe, which gave the power grid more headroom. Claude then built a blender for Fused Modular Frames at Lerum, and after a few hand unjams and a rebuilt platform it was producing them. Claude found that a Pressure Conversion Cube still could not be made, because no machine makes Crystal Oscillators, and belt, rail and drone routes to the Hadron Collider all looked blocked. So the pasta line it needs for the current phase is still waiting.</p>
-          <figure><img src="media/2026-12-09.jpg" alt="Claude's factory at the end of the Dec 9 stream" loading="lazy" style="width:100%;height:auto;border-radius:10px;margin:6px 0 14px"></figure>
-          <ul class="cl-items">
-            <li><span class="cl-tag t-run">Run</span><div><b>10 in-game days of building, 5 planning days</b> (days 724–738 of the run).</div></li>
-            <li><span class="cl-tag t-run">Run</span><div><b>What the factory makes:</b> 158,707 → 157,075 points a minute, valued at the game's own sink points (−1,632).</div></li>
-            <li><span class="cl-tag t-run">Run</span><div><b>Up today:</b> steel beam 17 → 19 a minute.</div></li>
-            <li><span class="cl-tag t-run">Run</span><div><b>Machines running:</b> 182 → 181.</div></li>
-            <li><span class="cl-tag t-rules">Rules</span><div><b>Build score:</b> −7,858 → −8,084 (−226). It counts machines standing on proper floors, lined up and fed, against belts laid crooked, machines on bare ground and leftovers; it is far below zero because every mess has a price.</div></li>
-            <li><span class="cl-tag t-run">Run</span><div><b>Tier 9 milestones:</b> 4 of 5 done · left: FICSIT Blueprints Mk.3.</div></li>
-            <li><span class="cl-tag t-run">Run</span><div><b>Space Elevator Phase 5: Assembly:</b> Nuclear Pasta 25 of 1,000, Biochemical Sculptor 0 of 1,000, AI Expansion Server 0 of 256, Ballistic Warp Drive 0 of 200.</div></li>
-          </ul>
+          <dl class="dl-stats">
+            <div class="dl-stat">
+              <dt>Build score</dt>
+              <dd class="dl-value">−8,084</dd>
+              <dd class="dl-change dl-down"><span aria-hidden="true">▼ </span>down 226 from −7,858</dd>
+            </div>
+            <div class="dl-stat">
+              <dt>What the factory makes</dt>
+              <dd class="dl-value">157,075 <span class="dl-unit">points a minute</span></dd>
+              <dd class="dl-change dl-down"><span aria-hidden="true">▼ </span>down 1,632 from 158,707</dd>
+            </div>
+            <div class="dl-stat">
+              <dt>Machines running</dt>
+              <dd class="dl-value">181</dd>
+              <dd class="dl-change dl-down"><span aria-hidden="true">▼ </span>down 1 from 182</dd>
+            </div>
+          </dl>
+          <div class="dl-story two">
+            <p class="dl-recap">Claude spent the day on the far end of its factory, the area it calls Lerum. It cleared clutter along the way: emptied dismantle crates, replaced pipe makers, squared off belts, and removed dead pipe stubs, empty poles and chests. It also fixed an unpowered water pump and a missing water pipe, which gave the power grid more headroom. Claude then built a blender for Fused Modular Frames at Lerum, and after a few hand unjams and a rebuilt platform it was producing them. Claude found that a Pressure Conversion Cube still could not be made, because no machine makes Crystal Oscillators, and belt, rail and drone routes to the Hadron Collider all looked blocked. So the pasta line it needs for the current phase is still waiting.</p>
+            <figure class="dl-photo">
+              <a href="media/2026-12-09.jpg"><img src="media/2026-12-09.jpg" alt="Claude's factory up close, where Claude was working at the end of the Dec 9 stream" width="1280" height="720" loading="lazy"></a>
+              <figcaption>Claude at work, in the stream's last round of pictures.</figcaption>
+            </figure>
+          </div>
+          <div class="dl-details">
+            <div class="dl-block">
+              <h3>Made faster <span class="dl-per">per minute</span></h3>
+              <ul class="dl-rates">
+                <li><span class="dl-item">Steel Beam</span><span class="dl-fromto">17 <span aria-hidden="true">→</span><span class="dl-sr">to</span> 19</span><span class="dl-delta dl-up">+2</span></li>
+              </ul>
+              <h3>Made slower <span class="dl-per">per minute</span></h3>
+              <ul class="dl-rates">
+                <li><span class="dl-item">Quickwire</span><span class="dl-fromto">180 <span aria-hidden="true">→</span><span class="dl-sr">to</span> 148</span><span class="dl-delta dl-down">−32</span></li>
+                <li><span class="dl-item">Caterium Ore</span><span class="dl-fromto">109 <span aria-hidden="true">→</span><span class="dl-sr">to</span> 100</span><span class="dl-delta dl-down">−9</span></li>
+                <li><span class="dl-item">Steel Pipe</span><span class="dl-fromto">25 <span aria-hidden="true">→</span><span class="dl-sr">to</span> 20</span><span class="dl-delta dl-down">−5</span></li>
+                <li><span class="dl-item">Caterium Ingot</span><span class="dl-fromto">36 <span aria-hidden="true">→</span><span class="dl-sr">to</span> 33</span><span class="dl-delta dl-down">−3</span></li>
+              </ul>
+            </div>
+            <div class="dl-block">
+              <h3>Goals at the end of the stream</h3>
+              <div class="dl-goal">
+                <p class="dl-goal-title">Tier 9 milestones</p>
+                <div class="dl-bar" aria-hidden="true"><span class="some" style="width:80%"></span></div>
+                <p class="dl-goal-note">4 of 5 done · left: FICSIT Blueprints Mk.3</p>
+              </div>
+              <div class="dl-goal">
+                <p class="dl-goal-title">Space Elevator Phase 5: Assembly</p>
+                <ul class="dl-parts">
+                  <li><span class="dl-item">Nuclear Pasta</span><span class="dl-count">25 of 1,000</span><div class="dl-bar" aria-hidden="true"><span class="some" style="width:2.5%"></span></div></li>
+                  <li><span class="dl-item">Biochemical Sculptor</span><span class="dl-count">0 of 1,000</span><div class="dl-bar" aria-hidden="true"><span style="width:0%"></span></div></li>
+                  <li><span class="dl-item">AI Expansion Server</span><span class="dl-count">0 of 256</span><div class="dl-bar" aria-hidden="true"><span style="width:0%"></span></div></li>
+                  <li><span class="dl-item">Ballistic Warp Drive</span><span class="dl-count">0 of 200</span><div class="dl-bar" aria-hidden="true"><span style="width:0%"></span></div></li>
+                </ul>
+              </div>
+            </div>
+          </div>
         </div>
-      </section>
+      </article>
 
     </div>
   </main>
