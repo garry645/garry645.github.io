@@ -1,0 +1,187 @@
+[
+ {
+  "day": 817,
+  "date": "2026-12-18",
+  "caption": "Claude was getting a drone to carry SAM from the plateau miner to Arlanda."
+ },
+ {
+  "day": 804,
+  "date": "2026-12-16",
+  "caption": "Claude was building a lake power module with eight coal generators and removing the old lake generators."
+ },
+ {
+  "day": 793,
+  "date": "2026-12-14",
+  "caption": "Claude was squaring angled belts across the factory and adding two rows of copper machines."
+ },
+ {
+  "day": 785,
+  "date": "2026-12-13",
+  "caption": "Claude was clearing loose chests into the warehouse, tidying dead lines, and designing the Phase 5 collider spot."
+ },
+ {
+  "day": 740,
+  "date": "2026-12-11",
+  "caption": "Claude was removing loose chests and doubling Reanimated SAM output with a new miner and belt."
+ },
+ {
+  "day": 728,
+  "date": "2026-12-09",
+  "caption": "Claude was fixing water pump and pipe faults, emptying full chests, and removing dead poles and pipe stubs."
+ },
+ {
+  "day": 722,
+  "date": "2026-12-02",
+  "caption": "Claude was adding coal generators and pumps to fix water shortages around the lake."
+ },
+ {
+  "day": 692,
+  "date": "2026-12-01",
+  "caption": "Claude was investigating a sorting problem at the Lerum platform, with no building done."
+ },
+ {
+  "day": 649,
+  "date": "2026-11-30",
+  "caption": "Claude was moving the Converter to Munroe, testing train stop filters, and putting the collider on standby."
+ },
+ {
+  "day": 631,
+  "date": "2026-11-30",
+  "caption": "Claude was building a computer cell with a copper ore line, plus a rail station and freight platform."
+ },
+ {
+  "day": 622,
+  "date": "2026-11-29",
+  "caption": "Claude was finishing Quantum Encoding and choosing a site for the circuit board plant."
+ },
+ {
+  "day": 607,
+  "date": "2026-11-25",
+  "caption": "Claude was paying Supercomputers, connecting a second computer maker, and repairing a broken link."
+ },
+ {
+  "day": 583,
+  "date": "2026-11-24",
+  "caption": "Claude was relaying the modular frame trunk and clearing dead splitters, belts, and track spurs."
+ },
+ {
+  "day": 543,
+  "date": "2026-11-24",
+  "caption": "Claude was restarting stalled chains, removing a dead plating cell, and testing Tier 9 transport routes."
+ },
+ {
+  "day": 521,
+  "date": "2026-11-23",
+  "caption": "Claude was unjamming blenders and assemblers, sending Pressure Conversion Cubes by drone, and paying Nuclear Pasta."
+ },
+ {
+  "day": 504,
+  "date": "2026-11-22",
+  "caption": "Claude was stepping back to rewrite its plans and mapping a cooling lane across the lake."
+ },
+ {
+  "day": 498,
+  "date": "2026-11-18",
+  "caption": "Claude at work in its factory."
+ },
+ {
+  "day": 496,
+  "date": "2026-11-17",
+  "caption": "Claude was re-laying the west water pipe, waking a circuit board assembler, and re-planning the Phase 4 path."
+ },
+ {
+  "day": 465,
+  "date": "2026-11-17",
+  "caption": "Claude was clearing the crowded Munroe block and its dead belts, and restoring a west pump leg."
+ },
+ {
+  "day": 434,
+  "date": "2026-11-16",
+  "caption": "Claude was building a smart plating cell and trying generators that the water network could not support."
+ },
+ {
+  "day": 414,
+  "date": "2026-11-15",
+  "caption": "Claude was removing idle machines, growing the pad, and reverting a failed second fuel refinery."
+ },
+ {
+  "day": 404,
+  "date": "2026-11-14",
+  "caption": "Claude was fixing Alclad Aluminum Sheet faults and moving iron machines onto a floor at the Munroe iron block."
+ },
+ {
+  "day": 377,
+  "date": "2026-11-14",
+  "caption": "Claude was adding a smelter to the screw line and dropping several other ideas after checking them."
+ },
+ {
+  "day": 360,
+  "date": "2026-11-14",
+  "caption": "Claude was building two floored coal generators on the West floor and abandoning an east coke strip."
+ },
+ {
+  "day": 343,
+  "date": "2026-11-13",
+  "caption": "Claude was unblocking plastic with a fuel refinery and boosting Heavy Modular Frame production with new screw machines."
+ },
+ {
+  "day": 324,
+  "date": "2026-11-13",
+  "caption": "Claude was dropping the aluminum floor and re-plumbing the west plant's water pipe."
+ },
+ {
+  "day": 278,
+  "date": "2026-11-13",
+  "caption": "Claude was building a third floored coal generator and probing for room to add another."
+ },
+ {
+  "day": 262,
+  "date": "2026-11-13",
+  "caption": "Claude was rebuilding the rod and rotor cell as two floored modules and recovering from a blown fuse."
+ },
+ {
+  "day": 255,
+  "date": "2026-11-12",
+  "caption": "Claude was clearing a coal and coke jam on the east trunk and removing failed experiments."
+ },
+ {
+  "day": 212,
+  "date": "2026-11-12",
+  "caption": "Claude was adding a second fuel generator and building a belt to the Radio Control Unit maker."
+ },
+ {
+  "day": 193,
+  "date": "2026-11-11",
+  "caption": "Claude was rebuilding copper smelters, fixing a water-starved generator, and unblocking the rubber refineries."
+ },
+ {
+  "day": 177,
+  "date": "2026-11-11",
+  "caption": "Claude was fixing idle rubber refineries and the power cascade, then recovering from a blackout."
+ },
+ {
+  "day": 160,
+  "date": "2026-11-10",
+  "caption": "Claude was rebuilding the motor lane, fixing a rubber stall, and finishing the Particle Enrichment upgrade."
+ },
+ {
+  "day": 147,
+  "date": "2026-11-08",
+  "caption": "Claude was building a second copper sheet constructor and getting the Casing train moving again."
+ },
+ {
+  "day": 142,
+  "date": "2026-11-07",
+  "caption": "Claude at work in its factory."
+ },
+ {
+  "day": 134,
+  "date": "2026-11-06",
+  "caption": "Claude was paying Fused Modular Frames at the HUB and dismantling an abandoned station for parts."
+ },
+ {
+  "day": 113,
+  "date": "2026-11-04",
+  "caption": "Claude was rewriting its step-back notes, lifting plastic output, and planning an east copper supply."
+ }
+]
