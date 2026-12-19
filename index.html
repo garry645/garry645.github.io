@@ -5,15 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Garrison Hatcher — Senior Android Engineer</title>
   <meta name="description" content="Garrison Hatcher: senior Android engineer in Atlanta. Kotlin, Jetpack Compose, Kotlin Multiplatform, and AI agent tooling.">
-  <script>
-    // Pick day or night before first paint: a saved choice wins, otherwise the time in Atlanta decides.
-    (function () {
-      var saved = null;
-      try { saved = localStorage.getItem("gh-theme"); } catch (e) {}
-      var h = +new Intl.DateTimeFormat("en-US", { hour: "numeric", hourCycle: "h23", timeZone: "America/New_York" }).format(new Date());
-      document.documentElement.dataset.theme = saved || (h >= 7 && h < 19 ? "day" : "night");
-    })();
-  </script>
+  <script src="assets/theme.js"></script>
   <link rel="stylesheet" href="assets/site.css">
   <link rel="stylesheet" href="assets/home.css">
 </head>
@@ -129,29 +121,5 @@
     </div>
   </footer>
 
-  <script>
-    (function () {
-      var root = document.documentElement;
-      var clock = document.querySelector(".clock");
-      var label = document.querySelector(".theme-toggle .label");
-      var fmt = new Intl.DateTimeFormat("en-US", { hour: "numeric", minute: "2-digit", timeZone: "America/New_York" });
-
-      function render() {
-        var t = root.dataset.theme;
-        document.querySelectorAll(".shift").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.set === t)); });
-        label.textContent = t;
-        clock.innerHTML = "It’s <b>" + fmt.format(new Date()) + "</b> in Atlanta, so you’re on the <b>" + t + " shift</b>. Tap “by " + (t === "day" ? "night" : "day") + "” to switch.";
-      }
-      function set(t) {
-        root.dataset.theme = t;
-        try { localStorage.setItem("gh-theme", t); } catch (e) {}
-        render();
-      }
-      document.querySelectorAll(".shift").forEach(function (b) { b.addEventListener("click", function () { set(b.dataset.set); }); });
-      document.querySelector(".theme-toggle").addEventListener("click", function () { set(root.dataset.theme === "day" ? "night" : "day"); });
-      render();
-      setInterval(render, 30000);
-    })();
-  </script>
 </body>
 </html>

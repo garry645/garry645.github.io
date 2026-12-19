@@ -6,6 +6,7 @@
   --surface: #10213a;
   --surface-2: #172c4a;
   --border: #25416a;
+  --edge: #33598c;
   --text: #eef6ff;
   --muted: #95abc6;
   --accent: #7cc8ff;
@@ -62,7 +63,7 @@ code { font-family: var(--mono); font-size: .9em; background: var(--surface-2); 
   display: inline-flex; align-items: center; gap: 8px;
   padding: 11px 18px; border-radius: 10px;
   font-weight: 650; font-size: 15px; text-decoration: none;
-  border: 2px solid var(--border); color: var(--text); background: var(--surface);
+  border: 2px solid var(--edge); color: var(--text); background: var(--surface);
   box-shadow: 3px 3px 0 var(--shadow);
   transition: transform .15s ease, box-shadow .15s ease, background .15s ease;
 }
@@ -283,4 +284,112 @@ section.cl-release { display: grid; grid-template-columns: 150px 1fr; gap: 28px;
   .cl-when { position: static; flex-direction: row; flex-wrap: wrap; align-items: center; gap: 10px; }
   .cl-items li { grid-template-columns: 1fr; gap: 8px; }
   .cl-recent { grid-template-columns: 1fr; }
+}
+
+/* ===== Day / night themes (theme.js sets data-theme on <html>) ===== */
+/* Day palette: white, navy ink, sky blue + deeper blue. Night uses the's :root. */
+:root[data-theme="day"] {
+  --bg: #f4f9ff;
+  --surface: #ffffff;
+  --surface-2: #e9f4fe;
+  --border: #c8dbee;
+  --edge: #0f2a44;
+  --text: #0f2a44;
+  --muted: #4c6580;
+  --accent: #5cb9f6;
+  --accent-hover: #7cc8ff;
+  --accent-ink: #0b2236;
+  --accent-2: #1d5fd1;
+  --shadow: #0f2a44;
+  color-scheme: light;
+}
+:root[data-theme="day"] a { color: var(--accent-2); }
+:root[data-theme="day"] .brand { color: var(--text); }
+:root[data-theme="day"] .nav a:not(.btn) { color: var(--muted); }
+:root[data-theme="day"] .nav a:not(.btn):hover { color: var(--text); }
+:root[data-theme="day"] .eyebrow,
+:root[data-theme="day"] .card .meta { color: var(--accent-2); }
+:root[data-theme="day"] .btn { color: var(--text); }
+
+html { overflow-x: clip; }
+body { transition: background-color .5s ease, color .5s ease; overflow-x: clip; }
+.site-header { transition: background-color .5s ease; }
+
+/* Theme toggle in the header */
+.theme-toggle {
+  display: inline-flex; align-items: center; gap: 8px; cursor: pointer;
+  font: 600 13px/1 var(--mono); color: var(--text);
+  background: var(--surface); border: 2px solid var(--edge); border-radius: 999px;
+  padding: 6px 12px 6px 6px; box-shadow: 2px 2px 0 var(--shadow);
+}
+.theme-toggle .knob {
+  width: 22px; height: 22px; border-radius: 50%; background: var(--accent);
+  box-shadow: inset -6px -2px 0 0 var(--bg); transition: box-shadow .4s ease, background .4s ease;
+}
+[data-theme="day"] .theme-toggle .knob { box-shadow: inset 0 0 0 0 var(--bg), 0 0 0 3px color-mix(in srgb, var(--accent) 35%, transparent); }
+
+
+.theme-toggle { margin-left: 4px; }
+
+/* ===== Shared look: outlined cards with hard shadows, sky accents ===== */
+h1, h2 { font-weight: 800; }
+.hero { position: relative; }
+.hero:not(.home .hero)::before {
+  content: ""; position: absolute; z-index: -1; pointer-events: none;
+  right: 0; top: 44px; width: clamp(140px, 20vw, 240px); aspect-ratio: 1; border-radius: 50%;
+  background: var(--accent); opacity: .85;
+  box-shadow: inset -42px -12px 0 0 var(--bg), 0 0 90px -20px color-mix(in srgb, var(--accent) 55%, transparent);
+  transition: box-shadow .8s ease;
+}
+[data-theme="day"] .hero:not(.home .hero)::before {
+  box-shadow: inset 0 0 0 0 var(--bg), 0 0 0 18px color-mix(in srgb, var(--accent) 16%, transparent), 0 0 0 38px color-mix(in srgb, var(--accent) 7%, transparent);
+}
+.hero h1, .hero .lede { position: relative; }
+
+section > .wrap > h2 { position: relative; padding-bottom: 14px; }
+section > .wrap > h2::after {
+  content: ""; position: absolute; left: 0; bottom: 0; width: 56px; height: 6px; border-radius: 3px; background: var(--accent);
+}
+
+.stat, .stage, .lesson, .legend-grid li, .cl-recent li, .card, .dl-block, .dl-key, .summary {
+  border: 2px solid var(--edge); box-shadow: 5px 5px 0 var(--shadow);
+}
+.stat b { font-family: var(--display); font-weight: 800; color: var(--accent); }
+[data-theme="day"] .stat b { color: var(--accent-2); }
+.stage .tag, .stage::after { font-weight: 600; }
+[data-theme="day"] .stage .tag, [data-theme="day"] .legend-grid b, [data-theme="day"] .cl-recent time { color: var(--accent-2); }
+.summary { border-left-width: 8px; border-left-color: var(--accent); }
+.cl-items li, .dl-stat { border-width: 1.5px; }
+.chips li { border: 2px solid var(--border); font-weight: 550; }
+
+.media-frame, .tour-video { border: 2px solid var(--edge); box-shadow: 8px 8px 0 var(--accent); }
+.hero-media .media-frame { box-shadow: 10px 10px 0 var(--accent); }
+.photo, .dl-photo a { border: 2px solid var(--edge); }
+.phone img { border-color: var(--edge); box-shadow: 8px 8px 0 var(--accent); }
+
+/* Day-mode fixes for colors that were written for a dark page */
+[data-theme="day"] .prose p, [data-theme="day"] .prose li { color: var(--text); }
+[data-theme="day"] .prose th { background: var(--surface-2); }
+[data-theme="day"] .prose th, [data-theme="day"] .prose td { border-color: var(--border); }
+[data-theme="day"] .t-tools { color: #1d5fd1; }
+[data-theme="day"] .t-rules { color: #c2362f; }
+[data-theme="day"] .t-camera { color: #0a7ea8; }
+[data-theme="day"] .t-stream { color: #6b4bd6; }
+[data-theme="day"] .t-run { color: #23824a; }
+[data-theme="day"] .t-perf { color: #9a6b00; }
+:root[data-theme="day"] { --dl-up: #1f8a4c; --dl-down: #c8372f; --dl-text-soft: #334e6a; }
+[data-theme="day"] .marker { box-shadow: 0 0 0 3px rgb(255 255 255 / .85), 0 2px 10px rgb(0 0 0 / .25); }
+
+@media (max-width: 860px) {
+  .theme-toggle .label { display: none; }
+  .theme-toggle { padding: 6px; }
+  .brand, .nav a { white-space: nowrap; }
+  .site-header .nav { gap: 14px; }
+  /* Phones: "Watch on Twitch" becomes a short "Twitch" pill so the header stays on one line. */
+  .nav .btn-sm:has(.live-dot) { font-size: 0; gap: 6px; padding: 7px 12px; }
+  .nav .btn-sm:has(.live-dot)::after { content: "Twitch"; font-size: 14px; }
+  .hero:not(.home .hero)::before { width: 120px; top: 20px; right: -30px; opacity: .5; }
+}
+@media (prefers-reduced-motion: reduce) {
+  body, .hero::before { transition: none; }
 }
