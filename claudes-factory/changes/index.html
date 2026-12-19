@@ -64,11 +64,32 @@
         </div>
       </section>
 
+      <section class="cl-release" id="2026-11-08" aria-labelledby="r-1108">
+        <div class="cl-when"><time datetime="2026-11-08">Nov 6–8</time><span class="cl-days">Days 136–149</span></div>
+        <div class="cl-body">
+          <h2 id="r-1108">Planning days that plan, and a look back instead of orders</h2>
+          <p class="cl-intro">Changes made while the run went on, most of them from watching days 136 to 149 on stream.</p>
+          <ul class="cl-items">
+            <li><span class="cl-tag t-run">Run</span><div><b>A planning day only plans.</b> On day 141 the stream called it a planning day while Claude placed a constructor two and a half minutes in. A step-back day now gets only the tools for looking: Claude surveys, plans on chat, writes its plan and goals, and stops. It neither breaks nor adds to a streak of days without growth.</div></li>
+            <li><span class="cl-tag t-tools">Tools</span><div><b>Goals with a size and a place.</b> Claude's threads were a flat list: one carried 21 sessions, with no size, place or way to tell when it was done. Claude now keeps a goal tree, from a whole factory or district down to the next piece, each goal with where it is and a check the game answers, such as a rate as built or a milestone. The stream shows the goal in focus, big to small.</div></li>
+            <li><span class="cl-tag t-tools">Tools</span><div><b>A survey of the space Claude builds in.</b> At four sizes (the whole factory, a site, a corridor from A to B, or one block's machines), it describes the ground, cliffs and rock, what Claude has built, what's off limits and what clears it, the creatures nearby, and the free space left. It describes and never proposes. On day 134's world the factory view read 28 blocks in under a second.</div></li>
+            <li><span class="cl-tag t-run">Run</span><div><b>Haiku looks back, and gives no orders.</b> When Claude keeps failing, Haiku takes a look over its shoulder. On day 146 those looks read like orders ("Stop placing on the lake. Fly to the HUB…"), with nothing of the past behind them. Haiku is now Claude's memory, not its coach: the problem it keeps running into, where it came up before, what it did then and how that held up.</div></li>
+            <li><span class="cl-tag t-run">Run</span><div><b>Claude reads the look before it builds again.</b> Days 101 to 149 brought Claude 268 looks, and its next thoughts used about 20 of them. After a look, Claude's next build now waits until it says on chat what it takes from it. Looking around is never held up, and after two held builds the look counts as ignored and is logged.</div></li>
+            <li><span class="cl-tag t-stream">Stream</span><div><b>Belts show what they carry.</b> Belts on stream were drawn bare: the game draws a belt's items only within 200 m of the player's body, never of the camera. While the stream camera has the view, that range is now 10 km.</div></li>
+            <li><span class="cl-tag t-tools">Tools</span><div><b>Parts fly from Claude's drone.</b> A building's parts flew in from the player's body, wherever it was, so Claude's builds waited on parts crossing the map. They now come from Claude's drone: with the body 1.8 km away, a power pole stood in about 5 seconds.</div></li>
+            <li><span class="cl-tag t-tools">Tools</span><div><b>A blown fuse is reset nearby.</b> Resetting a fuse sent Claude to the building it named, on day 140 a generator across the map, 13–17 s of flying each time. It's now reset at the nearest building on the same circuit.</div></li>
+            <li><span class="cl-tag t-run">Run</span><div><b>The nightly check finishes again.</b> The check of what Claude built ran out of time every day from 136 to 147, and judged more each time: 2,555 buildings by day 147. It now reads the ground 400 points at a time, down from over 350 s to about 10 s.</div></li>
+            <li><span class="cl-tag t-run">Run</span><div><b>Every call is on the record.</b> Each tool call is logged with its outcome, why a refusal happened, and what it built or removed, and where. A report per tool counts calls, refusals, time and builds.</div></li>
+            <li><span class="cl-tag t-stream">Stream</span><div><b>A tidier picture.</b> The "Working on" card is rewritten every 45 seconds, not 90, and the game's orange mouse cursor no longer shows up on stream when the mouse crosses the game's window.</div></li>
+          </ul>
+        </div>
+      </section>
+
       <section class="cl-release" id="2026-11-06" aria-labelledby="r-1106">
-        <div class="cl-when"><time datetime="2026-11-06">Nov 6</time><span class="cl-status">Next run</span></div>
+        <div class="cl-when"><time datetime="2026-11-06">Nov 6</time></div>
         <div class="cl-body">
           <h2 id="r-1106">Track that goes where it's planned</h2>
-          <p class="cl-intro">Found while testing the railway tools on a copy of the world before the next run.</p>
+          <p class="cl-intro">Found while testing the railway tools on a copy of the world, before they went into the run.</p>
           <ul class="cl-items">
             <li><span class="cl-tag t-tools">Tools</span><div><b>Track starts the way it's pointed.</b> A railway started on open ground ignored the direction Claude gave it, set off sideways and curved round. It now leaves the way it's asked, in the game's own 10° steps.</div></li>
             <li><span class="cl-tag t-tools">Tools</span><div><b>Supports where the plan puts them.</b> The planner sometimes lifted a track's start, or its end at a cliff's edge, a little off the ground with nothing under it. The game put it back on the ground and refused the piece. Those ends now get a column under them, built before the track.</div></li>
@@ -78,10 +99,10 @@
       </section>
 
       <section class="cl-release" id="2026-11-05" aria-labelledby="r-1105">
-        <div class="cl-when"><time datetime="2026-11-05">Nov 5</time><span class="cl-status">Next run</span></div>
+        <div class="cl-when"><time datetime="2026-11-05">Nov 5</time></div>
         <div class="cl-body">
           <h2 id="r-1105">A lighter stream, freight cars and explosives</h2>
-          <p class="cl-intro">Most of this comes from a measured pass over what the whole setup costs to run. All of it was tested on a copy of the world and goes into the next run.</p>
+          <p class="cl-intro">Most of this comes from a measured pass over what the whole setup costs to run. All of it was tested on a copy of the world before it went into the run.</p>
           <ul class="cl-items">
             <li><span class="cl-tag t-perf">Performance</span><div><b>The game no longer draws frames nobody sees.</b> It was running at about 85 frames a second for a 60 fps stream, and much faster when nothing slowed it down. While the stream camera has the view, the game is capped at the stream's 60. On the test copy, frames held at 16.7 ms, a steady 60.</div></li>
             <li><span class="cl-tag t-perf">Performance</span><div><b>No more half-second freezes while Claude lays belts.</b> After every belt it built or removed, Claude's tools read back every belt in the world, about 1,860 of them, and the game paused for 0.4–0.55 s each time. They now read only the belts they touched. On the test copy, building and removing belts, no frame took longer than 35 ms.</div></li>
