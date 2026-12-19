@@ -8,6 +8,11 @@
   var hour = +new Intl.DateTimeFormat("en-US", { hour: "numeric", hourCycle: "h23", timeZone: "America/New_York" }).format(new Date());
   root.dataset.theme = saved || (hour >= 7 && hour < 19 ? "day" : "night");
 
+  // Installable app: register the service worker (see /sw.js).
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", function () { navigator.serviceWorker.register("/sw.js").catch(function () {}); });
+  }
+
   document.addEventListener("DOMContentLoaded", function () {
     // Add the header toggle on pages that don't have one in their markup.
     var toggle = document.querySelector(".theme-toggle");
@@ -35,8 +40,10 @@
     var clock = document.querySelector(".clock");
     var fmt = new Intl.DateTimeFormat("en-US", { hour: "numeric", minute: "2-digit", timeZone: "America/New_York" });
 
+    var themeMeta = document.querySelector('meta[name="theme-color"]');
     function render() {
       var t = root.dataset.theme;
+      if (themeMeta) themeMeta.content = t === "day" ? "#f4f9ff" : "#0a1626";
       if (label) label.textContent = t;
       shifts.forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.set === t)); });
       if (clock) {
