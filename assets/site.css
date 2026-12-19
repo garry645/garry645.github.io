@@ -1,18 +1,18 @@
 @import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Instrument+Sans:wght@400..700&family=JetBrains+Mono:wght@400;600&display=swap");
 
-/* Night palette: violet ink, warm paper text, lime + coral. Home page adds a day palette in home.css. */
+/* Night palette: deep navy, sky blue. Home page adds a white + sky day palette in home.css. */
 :root {
-  --bg: #100d17;
-  --surface: #19151f;
-  --surface-2: #231e2b;
-  --border: #322b3d;
-  --text: #f3eee6;
-  --muted: #a69fb0;
-  --accent: #c8f13a;
-  --accent-hover: #d8ff5c;
-  --accent-ink: #141a00;
-  --accent-2: #ff6b4a;
-  --shadow: #000;
+  --bg: #0a1626;
+  --surface: #10213a;
+  --surface-2: #172c4a;
+  --border: #25416a;
+  --text: #eef6ff;
+  --muted: #95abc6;
+  --accent: #7cc8ff;
+  --accent-hover: #a0d8ff;
+  --accent-ink: #06182b;
+  --accent-2: #2f6fd6;
+  --shadow: #02070e;
   --radius: 14px;
   --max: 1080px;
   --font: "Instrument Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -205,7 +205,7 @@ h3 { font-size: 19px; margin: 0 0 8px; letter-spacing: -.01em; }
 .card p { color: var(--muted); margin: 0; font-size: 15.5px; }
 .card .meta { font: 600 12.5px/1.4 var(--mono); color: var(--accent); letter-spacing: .04em; text-transform: uppercase; }
 .card .links { margin-top: auto; display: flex; gap: 10px; flex-wrap: wrap; }
-.placeholder-art { aspect-ratio: 16 / 9; display: grid; place-items: center; background: radial-gradient(circle at 30% 30%, #2a2a14, var(--surface-2)); color: var(--accent); font-size: 44px; }
+.placeholder-art { aspect-ratio: 16 / 9; display: grid; place-items: center; background: radial-gradient(circle at 30% 30%, #173a5e, var(--surface-2)); color: var(--accent); font-size: 44px; }
 
 /* Prose (policy pages) */
 .prose { max-width: 72ch; padding: 48px 0 72px; }

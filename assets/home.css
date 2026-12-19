@@ -1,18 +1,18 @@
 /* Home page only, on top of site.css. Adds the day/night themes and the home layout. */
 
-/* Day palette: cream paper, ink, coral + cobalt. Night uses site.css's :root. */
+/* Day palette: white, navy ink, sky blue + deeper blue. Night uses site.css's :root. */
 :root[data-theme="day"] {
-  --bg: #f4eee3;
-  --surface: #fffaf2;
-  --surface-2: #f8f0e2;
-  --border: #1d1824;
-  --text: #1d1824;
-  --muted: #5d5566;
-  --accent: #ff5a36;
-  --accent-hover: #ff7352;
-  --accent-ink: #1d1824;
-  --accent-2: #2b45e0;
-  --shadow: #1d1824;
+  --bg: #f4f9ff;
+  --surface: #ffffff;
+  --surface-2: #e9f4fe;
+  --border: #0f2a44;
+  --text: #0f2a44;
+  --muted: #4c6580;
+  --accent: #5cb9f6;
+  --accent-hover: #7cc8ff;
+  --accent-ink: #0b2236;
+  --accent-2: #1d5fd1;
+  --shadow: #0f2a44;
   color-scheme: light;
 }
 :root[data-theme="day"] a { color: var(--accent-2); }
