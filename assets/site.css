@@ -1,16 +1,23 @@
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Instrument+Sans:wght@400..700&family=JetBrains+Mono:wght@400;600&display=swap");
+
+/* Night palette: violet ink, warm paper text, lime + coral. Home page adds a day palette in home.css. */
 :root {
-  --bg: #0c0e11;
-  --surface: #14181d;
-  --surface-2: #1b2027;
-  --border: #29303a;
-  --text: #e9ebee;
-  --muted: #9ba4ae;
-  --accent: #ff9a2e;
-  --accent-ink: #1a1006;
+  --bg: #100d17;
+  --surface: #19151f;
+  --surface-2: #231e2b;
+  --border: #322b3d;
+  --text: #f3eee6;
+  --muted: #a69fb0;
+  --accent: #c8f13a;
+  --accent-hover: #d8ff5c;
+  --accent-ink: #141a00;
+  --accent-2: #ff6b4a;
+  --shadow: #000;
   --radius: 14px;
   --max: 1080px;
-  --font: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --mono: ui-monospace, "SF Mono", "Cascadia Code", Consolas, monospace;
+  --font: "Instrument Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --display: "Bricolage Grotesque", var(--font);
+  --mono: "JetBrains Mono", ui-monospace, "SF Mono", "Cascadia Code", Consolas, monospace;
   color-scheme: dark;
 }
 
@@ -39,7 +46,13 @@ code { font-family: var(--mono); font-size: .9em; background: var(--surface-2); 
   border-bottom: 1px solid var(--border);
 }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 60px; }
-.brand { color: var(--text); text-decoration: none; font-weight: 650; letter-spacing: -.01em; }
+.brand { color: var(--text); text-decoration: none; font: 700 18px/1 var(--display); letter-spacing: -.02em; display: inline-flex; align-items: center; gap: 10px; }
+.brand::before {
+  content: "GH"; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 10px;
+  font: 700 13px/1 var(--mono); letter-spacing: 0; color: var(--accent-ink); background: var(--accent);
+  transform: rotate(-6deg); transition: transform .2s ease;
+}
+.brand:hover::before { transform: rotate(6deg) scale(1.05); }
 .nav { display: flex; gap: 20px; align-items: center; font-size: 15px; }
 .nav a:not(.btn) { color: var(--muted); text-decoration: none; }
 .nav a:not(.btn):hover { color: var(--text); }
@@ -47,21 +60,24 @@ code { font-family: var(--mono); font-size: .9em; background: var(--surface-2); 
 /* Buttons */
 .btn {
   display: inline-flex; align-items: center; gap: 8px;
-  padding: 11px 18px; border-radius: 999px;
-  font-weight: 600; font-size: 15px; text-decoration: none;
-  border: 1px solid var(--border); color: var(--text); background: var(--surface);
-  transition: transform .15s ease, background .15s ease;
+  padding: 11px 18px; border-radius: 10px;
+  font-weight: 650; font-size: 15px; text-decoration: none;
+  border: 2px solid var(--border); color: var(--text); background: var(--surface);
+  box-shadow: 3px 3px 0 var(--shadow);
+  transition: transform .15s ease, box-shadow .15s ease, background .15s ease;
 }
-.btn:hover { transform: translateY(-1px); background: var(--surface-2); }
+.btn:hover { transform: translate(-2px, -2px); box-shadow: 5px 5px 0 var(--shadow); background: var(--surface-2); }
+.btn:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--shadow); }
 .btn-primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
-.btn-primary:hover { background: #ffab52; }
+.btn-primary:hover { background: var(--accent-hover); }
 .btn-sm { padding: 7px 14px; font-size: 14px; }
 .live-dot { width: 8px; height: 8px; border-radius: 50%; background: #e5484d; box-shadow: 0 0 0 3px rgb(229 72 77 / .25); }
 
 /* Hero */
 .hero { padding: 72px 0 28px; }
-.eyebrow { color: var(--accent); font-weight: 650; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; margin: 0 0 14px; }
-h1 { font-size: clamp(36px, 6vw, 64px); line-height: 1.04; letter-spacing: -.03em; margin: 0 0 18px; max-width: 14ch; }
+.eyebrow { color: var(--accent); font: 600 13px/1.4 var(--mono); letter-spacing: .06em; text-transform: uppercase; margin: 0 0 14px; }
+h1, h2, h3 { font-family: var(--display); }
+h1 { font-size: clamp(36px, 6vw, 64px); line-height: 1; letter-spacing: -.035em; font-weight: 800; margin: 0 0 18px; max-width: 14ch; }
 h1.two-line { max-width: none; }
 h1.two-line span { display: block; text-wrap: balance; }
 h1.two-line span + span { color: var(--accent); }
@@ -187,9 +203,9 @@ h3 { font-size: 19px; margin: 0 0 8px; letter-spacing: -.01em; }
 .card img { aspect-ratio: 16 / 9; object-fit: cover; width: 100%; }
 .card .body { padding: 20px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
 .card p { color: var(--muted); margin: 0; font-size: 15.5px; }
-.card .meta { font-size: 13px; color: var(--accent); font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.card .meta { font: 600 12.5px/1.4 var(--mono); color: var(--accent); letter-spacing: .04em; text-transform: uppercase; }
 .card .links { margin-top: auto; display: flex; gap: 10px; flex-wrap: wrap; }
-.placeholder-art { aspect-ratio: 16 / 9; display: grid; place-items: center; background: radial-gradient(circle at 30% 30%, #2a2116, var(--surface-2)); color: var(--accent); font-size: 44px; }
+.placeholder-art { aspect-ratio: 16 / 9; display: grid; place-items: center; background: radial-gradient(circle at 30% 30%, #2a2a14, var(--surface-2)); color: var(--accent); font-size: 44px; }
 
 /* Prose (policy pages) */
 .prose { max-width: 72ch; padding: 48px 0 72px; }

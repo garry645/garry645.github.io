@@ -1,73 +1,157 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="night">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Garrison Hatcher — Senior Android Engineer</title>
   <meta name="description" content="Garrison Hatcher: senior Android engineer in Atlanta. Kotlin, Jetpack Compose, Kotlin Multiplatform, and AI agent tooling.">
+  <script>
+    // Pick day or night before first paint: a saved choice wins, otherwise the time in Atlanta decides.
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem("gh-theme"); } catch (e) {}
+      var h = +new Intl.DateTimeFormat("en-US", { hour: "numeric", hourCycle: "h23", timeZone: "America/New_York" }).format(new Date());
+      document.documentElement.dataset.theme = saved || (h >= 7 && h < 19 ? "day" : "night");
+    })();
+  </script>
   <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="assets/home.css">
 </head>
-<body>
+<body class="home">
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="./">Garrison Hatcher</a>
       <nav class="nav" aria-label="Site">
-        <a href="#projects">Projects</a>
+        <a href="#work">Projects</a>
         <a href="https://github.com/garry645">GitHub</a>
+        <button class="theme-toggle" type="button" aria-label="Switch between day and night"><span class="knob" aria-hidden="true"></span><span class="label">night</span></button>
       </nav>
     </div>
   </header>
 
   <main>
     <div class="wrap hero">
-      <p class="eyebrow">Senior Android Engineer · Atlanta</p>
-      <h1 class="two-line"><span>Android engineer by day.</span> <span>Vibe coder by night.</span></h1>
-      <p class="lede">I build what people need at work, and I build what I want at home. Six years of Kotlin at Chewy, NCR, Ditto and BridgeView: Jetpack Compose, Coroutines and Flow, modular architecture, Kotlin↔Rust interop.</p>
+      <div class="sky" aria-hidden="true"><div class="stars"></div><div class="orb"></div></div>
+      <p class="eyebrow">Senior Android Engineer · Atlanta, GA</p>
+      <h1>
+        <span class="line">Android engineer <button class="shift" type="button" data-set="day">by&nbsp;day.</button></span>
+        <span class="line">Vibe coder <button class="shift" type="button" data-set="night">by&nbsp;night.</button></span>
+      </h1>
+      <p class="clock" aria-live="polite"></p>
+      <p class="lede">I build what people need at work, and I build what I want at home. Six years of Kotlin at Chewy, NCR, Ditto and BridgeView, plus a habit of turning “what if…” into side projects at 11&nbsp;pm.</p>
       <div class="actions">
-        <a class="btn btn-primary" href="#projects">See projects</a>
+        <a class="btn btn-primary" href="#work">See what I’ve built →</a>
         <a class="btn" href="https://github.com/garry645">GitHub</a>
       </div>
     </div>
 
-    <section id="projects">
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <ul><li>Kotlin</li><li>Jetpack Compose</li><li>Kotlin Multiplatform</li><li>Coroutines &amp; Flow</li><li>Kotlin ↔ Rust</li><li>MCP servers</li><li>Unreal C++</li><li>AI agents</li></ul>
+        <ul><li>Kotlin</li><li>Jetpack Compose</li><li>Kotlin Multiplatform</li><li>Coroutines &amp; Flow</li><li>Kotlin ↔ Rust</li><li>MCP servers</li><li>Unreal C++</li><li>AI agents</li></ul>
+      </div>
+    </div>
+
+    <section class="shifts">
+      <div class="wrap shift-grid">
+        <article class="panel day">
+          <span class="panel-label">9 to 5</span>
+          <h2><span class="ico" aria-hidden="true">☀︎</span> The day shift</h2>
+          <p>Six years shipping Android apps that real people open every day.</p>
+          <ul class="employers"><li>Chewy</li><li>NCR</li><li>Ditto</li><li>BridgeView</li></ul>
+          <ul class="chips"><li>Jetpack Compose</li><li>Coroutines &amp; Flow</li><li>Modular architecture</li><li>Kotlin ↔ Rust interop</li><li>KMP</li></ul>
+        </article>
+        <article class="panel night">
+          <span class="panel-label">after hours</span>
+          <h2><span class="ico" aria-hidden="true">☾</span> The night shift</h2>
+          <p>Whatever I can’t stop thinking about. Lately: handing a video game to an AI, and an app that ranks my music by how fast it makes me run.</p>
+          <ul class="chips"><li>AI agents</li><li>MCP</li><li>Unreal Engine mods</li><li>Twitch streaming</li><li>Android side apps</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="work" class="work">
       <div class="wrap">
-        <h2>Projects</h2>
-        <p class="section-intro">Things I've built on my own time.</p>
-        <div class="cards">
-          <article class="card">
-            <img src="claudes-factory/media/thumb/d133-hero-space-elevator.jpg" alt="The factory Claude built, with the Space Elevator" width="800" height="450" loading="lazy">
-            <div class="body">
-              <span class="meta">AI agent · C++ / UE5 · MCP</span>
-              <h3>ClaudesFactory</h3>
-              <p>Claude plays Satisfactory by itself through a custom game mod and a 74-tool MCP server, live on Twitch for days at a time.</p>
-              <div class="links">
-                <a class="btn btn-sm btn-primary" href="claudes-factory/">See the project</a>
-                <a class="btn btn-sm" href="https://www.twitch.tv/gamergarry645">Twitch</a>
-              </div>
-            </div>
-          </article>
-          <article class="card">
-            <img src="runners-block/media/banner.jpg" alt="Three Runner's Block screens: a run in progress, a run's route map colored by song, and Insights with your power song" width="1600" height="900" loading="lazy">
-            <div class="body">
-              <span class="meta">Android · Kotlin · Jetpack Compose</span>
-              <h3>Runner's Block</h3>
-              <p>A run tracker that finds the songs that make you run faster: it matches your GPS pace to whatever's playing in any music app and ranks your music.</p>
-              <div class="links">
-                <a class="btn btn-sm btn-primary" href="runners-block/">See the project</a>
-                <a class="btn btn-sm" href="runners-block/privacy/">Privacy policy</a>
-              </div>
-            </div>
-          </article>
+        <div class="work-head">
+          <h2>Things I built<br>on my own time.</h2>
+          <p>No tickets, no sprints. Just ideas that wouldn’t leave me alone.</p>
         </div>
+
+        <article class="project">
+          <a class="shot" href="claudes-factory/">
+            <span class="sticker"><span class="live-dot" aria-hidden="true"></span>On Twitch</span>
+            <img src="claudes-factory/media/thumb/d133-hero-space-elevator.jpg" alt="The factory Claude built, with the Space Elevator" width="800" height="450" loading="lazy">
+          </a>
+          <div>
+            <span class="num-big" aria-hidden="true">01</span>
+            <span class="meta eyebrow">AI agent · C++ / UE5 · MCP</span>
+            <h3>ClaudesFactory</h3>
+            <p>Claude plays Satisfactory by itself through a custom game mod and a 74-tool MCP server, live on Twitch for days at a time. Nobody touches the controls.</p>
+            <div class="links">
+              <a class="btn btn-primary" href="claudes-factory/">See the project</a>
+              <a class="btn" href="claudes-factory/daily/">Daily log</a>
+              <a class="btn" href="https://www.twitch.tv/gamergarry645">Twitch</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project">
+          <a class="shot" href="runners-block/">
+            <span class="sticker">♫ Android app</span>
+            <img src="runners-block/media/banner.jpg" alt="Three Runner's Block screens: a run in progress, a run's route map colored by song, and Insights with your power song" width="1600" height="900" loading="lazy">
+          </a>
+          <div>
+            <span class="num-big" aria-hidden="true">02</span>
+            <span class="meta eyebrow">Android · Kotlin · Jetpack Compose</span>
+            <h3>Runner’s Block</h3>
+            <p>A run tracker that finds the songs that make you run faster. It matches your GPS pace to whatever’s playing in any music app and ranks your music.</p>
+            <div class="links">
+              <a class="btn btn-primary" href="runners-block/">See the project</a>
+              <a class="btn" href="runners-block/privacy/">Privacy policy</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="signoff">
+      <div class="wrap">
+        <p>Built by day. <span>Shipped by night.</span></p>
+        <a class="btn btn-primary" href="https://github.com/garry645">Find me on GitHub →</a>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="wrap">
-      <span>© 2026 Garrison Hatcher</span>
+      <span>© 2026 Garrison Hatcher · Atlanta</span>
       <a href="https://github.com/garry645">github.com/garry645</a>
     </div>
   </footer>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var clock = document.querySelector(".clock");
+      var label = document.querySelector(".theme-toggle .label");
+      var fmt = new Intl.DateTimeFormat("en-US", { hour: "numeric", minute: "2-digit", timeZone: "America/New_York" });
+
+      function render() {
+        var t = root.dataset.theme;
+        document.querySelectorAll(".shift").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.set === t)); });
+        label.textContent = t;
+        clock.innerHTML = "It’s <b>" + fmt.format(new Date()) + "</b> in Atlanta, so you’re on the <b>" + t + " shift</b>. Tap “by " + (t === "day" ? "night" : "day") + "” to switch.";
+      }
+      function set(t) {
+        root.dataset.theme = t;
+        try { localStorage.setItem("gh-theme", t); } catch (e) {}
+        render();
+      }
+      document.querySelectorAll(".shift").forEach(function (b) { b.addEventListener("click", function () { set(b.dataset.set); }); });
+      document.querySelector(".theme-toggle").addEventListener("click", function () { set(root.dataset.theme === "day" ? "night" : "day"); });
+      render();
+      setInterval(render, 30000);
+    })();
+  </script>
 </body>
 </html>
