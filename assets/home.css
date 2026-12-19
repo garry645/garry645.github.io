@@ -117,7 +117,7 @@
 
 @media (max-width: 860px) {
   .home .hero { padding-top: 56px; }
-  .orb { right: -90px; top: 20px; opacity: .55; }
+  .orb { right: -120px; top: -60px; width: 220px; opacity: .45; }
   .shift-grid, .project { grid-template-columns: 1fr; }
   .project { gap: 28px; }
   .project:nth-child(even) .shot { order: 0; }
@@ -127,4 +127,35 @@
 @media (prefers-reduced-motion: reduce) {
   .ticker-track { animation: none; }
   body.home, .orb, .shift, .shot img, .stars { transition: none; }
+}
+
+@media (max-width: 600px) {
+  .home .hero { padding: 40px 0 44px; }
+  .eyebrow .who { display: block; color: var(--text); margin-bottom: 2px; }
+  .eyebrow .who .sep { display: none; }
+  .home h1 { font-size: clamp(42px, 12.5vw, 60px); margin-bottom: 18px; }
+  .clock { font-size: 13px; }
+  .ticker { margin-top: 0; }
+  .shifts { padding: 64px 0 24px; }
+  .shift-grid { gap: 30px; }
+  .panel { padding: 22px 20px; box-shadow: 5px 5px 0 var(--shadow); }
+  .employers li { font-size: 24px; }
+  .work { padding: 40px 0 64px; }
+  .work-head { margin-bottom: 20px; }
+  .project { padding: 32px 0; gap: 22px; }
+  .shot img { box-shadow: 7px 7px 0 var(--accent); }
+  .project:nth-child(even) .shot img { box-shadow: -7px 7px 0 var(--accent-2); }
+  .sticker { left: -6px; top: -14px; font-size: 12px; }
+  .project:nth-child(even) .sticker { right: -6px; }
+  .num-big { font-size: 52px; }
+  .project p { font-size: 16.5px; }
+  .project .links { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .project .links .btn { justify-content: center; min-height: 48px; }
+  .project .links .btn-primary { grid-column: 1 / -1; }
+  .signoff { padding: 24px 0 56px; }
+  .signoff .btn { width: 100%; justify-content: center; min-height: 52px; }
+}
+.home main { overflow-x: clip; }
+@media (max-width: 600px) {
+  .project .links .btn-primary + .btn:last-child { grid-column: 1 / -1; }
 }

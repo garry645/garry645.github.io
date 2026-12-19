@@ -388,8 +388,67 @@ section > .wrap > h2::after {
   /* Phones: "Watch on Twitch" becomes a short "Twitch" pill so the header stays on one line. */
   .nav .btn-sm:has(.live-dot) { font-size: 0; gap: 6px; padding: 7px 12px; }
   .nav .btn-sm:has(.live-dot)::after { content: "Twitch"; font-size: 14px; }
-  .hero:not(.home .hero)::before { width: 120px; top: 20px; right: -30px; opacity: .5; }
+  .hero:not(.home .hero)::before { width: 110px; top: -34px; right: -46px; opacity: .4; }
+}
+.theme-toggle { flex-shrink: 0; }
+.site-header .nav { min-width: 0; }
+@media (max-width: 480px) {
+  /* Phones: the brand becomes just the GH badge (the name stays for screen readers) so the nav and toggle fit. */
+  .brand { font-size: 0; gap: 0; }
+  .site-header .nav { gap: 12px; font-size: 14.5px; }
 }
 @media (prefers-reduced-motion: reduce) {
   body, .hero::before { transition: none; }
+}
+
+/* ===== Mobile first-class: phones get their own layouts, not squeezed desktop ones ===== */
+html { -webkit-tap-highlight-color: transparent; }
+a, button { touch-action: manipulation; }
+@media (max-width: 860px) {
+  /* Steps (how it works / how it's built) become a vertical timeline instead of stacked cards. */
+  .pipeline { gap: 0; margin-left: 9px; border-left: 2px solid var(--edge); }
+  .stage { background: none; border: 0; box-shadow: none; border-radius: 0; padding: 0 0 26px 24px; }
+  .stage:last-child { padding-bottom: 4px; }
+  .stage::before {
+    content: ""; position: absolute; left: -9px; top: 2px; width: 16px; height: 16px; border-radius: 50%;
+    background: var(--accent); border: 3px solid var(--bg); box-sizing: border-box; box-shadow: 0 0 0 2px var(--edge);
+  }
+  .stage:not(:last-child)::after { content: none; }
+  .stage h3 { margin-top: 4px; }
+
+  /* Screenshot carousel: edge to edge, snaps to each phone, room for the shadows. */
+  .phones {
+    grid-template-columns: repeat(3, 72%); gap: 18px; margin-inline: -16px; padding: 4px 16px 18px;
+    scroll-padding-inline: 16px; scrollbar-width: none; overscroll-behavior-x: contain;
+  }
+  .phones::-webkit-scrollbar { display: none; }
+  .phone { scroll-snap-align: start; }
+
+  /* Lessons: an image inside a card doesn't need a second shadow. */
+  .lesson .media-frame { box-shadow: none; }
+}
+@media (max-width: 600px) {
+  .actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .actions .btn { justify-content: center; min-height: 48px; }
+  .actions .btn:only-child { grid-column: 1 / -1; }
+  .chips { gap: 6px; }
+  .chips li { font-size: 13.5px; padding: 5px 11px; }
+  .stats { gap: 10px; }
+  .stat { padding: 14px; }
+  .stat b { font-size: 24px; }
+  .hero { padding-top: 36px; }
+  section { padding: 44px 0; }
+}
+@media (max-width: 600px) {
+  /* Tables (the privacy policy) become one card per row on phones. */
+  .prose table, .prose tbody, .prose tr, .prose td { display: block; width: 100%; }
+  .prose thead { display: none; }
+  .prose tr { border: 2px solid var(--edge); border-radius: 12px; background: var(--surface); padding: 6px 14px; margin-bottom: 12px; box-shadow: 4px 4px 0 var(--shadow); }
+  .prose td { border: 0; padding: 8px 0; }
+  .prose td + td { border-top: 1px solid var(--border); }
+  .prose td[data-label]::before {
+    content: attr(data-label); display: block; margin-bottom: 2px;
+    font: 600 11.5px/1.4 var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--accent);
+  }
+  [data-theme="day"] .prose td[data-label]::before { color: var(--accent-2); }
 }
