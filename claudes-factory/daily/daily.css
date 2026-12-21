@@ -29,6 +29,27 @@
 .dl-key dt { color: var(--text); font-weight: 650; font-size: 14.5px; }
 .dl-key dd { margin: 2px 0 0; color: var(--muted); font-size: 14.5px; line-height: 1.55; }
 
+/* The runs: the way between the latest days and each run's page */
+.dl-hero .eyebrow a { color: inherit; }
+.dl-runs { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; max-width: 860px; margin: 0 0 22px; }
+.dl-run {
+  display: flex; flex-direction: column; gap: 2px; min-width: 0; padding: 11px 16px 12px; border-radius: 12px; text-decoration: none;
+  color: var(--text); background: var(--surface); border: 2px solid var(--edge, var(--border)); box-shadow: 3px 3px 0 var(--shadow, transparent);
+}
+.dl-hero .dl-run b { color: var(--text); font-size: 16px; }
+.dl-run span { color: var(--muted); font-size: 14px; line-height: 1.4; }
+.dl-run:hover b { text-decoration: underline; text-underline-offset: 3px; }
+.dl-run:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.dl-run[aria-current="page"] { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 12%, var(--surface)); }
+.dl-hero .stats { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); max-width: 420px; margin: 0 0 16px; }
+.dl-stages { max-width: 860px; margin: 0 0 18px; }
+.dl-stages .dl-parts { display: block; columns: 2 240px; column-gap: 36px; }
+.dl-stages .dl-parts li { break-inside: avoid; padding: 4px 0; }
+.dl-notes { max-width: 68ch; margin: 0 0 18px; color: var(--muted); font-size: 15.5px; line-height: 1.6; }
+.dl-notes p { margin: 0 0 8px; }
+.dl-empty { margin: 0; padding: 28px 0; color: var(--muted); }
+.dl-more { display: flex; flex-wrap: wrap; gap: 12px; padding-top: 0; padding-bottom: 56px; }
+
 /* One day */
 #entries { padding: 8px 0 64px; }
 #entries > * + * { border-top: 1px solid var(--border); }
@@ -171,6 +192,8 @@
   .dl-block { padding: 12px 14px 14px; }
   .dl-rates li { gap: 10px; font-size: 14.5px; }
   .dl-recap { font-size: 16px; }
+  .dl-runs { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .dl-run { flex-flow: row wrap; align-items: baseline; gap: 0 10px; padding: 9px 14px 10px; }
   .dl-hours > summary { padding: 11px 14px; }
   .dl-hour > summary { flex-wrap: wrap; padding: 11px 14px; }
   .dl-hour-time { flex: 0 0 auto; }
