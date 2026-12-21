@@ -83,6 +83,42 @@
 .dl-photo a:hover img { opacity: .9; }
 .dl-photo figcaption { margin-top: 8px; font-size: 13.5px; }
 
+/* Hour by hour: a list of hours, each opened and closed by the reader */
+.dl-hours {
+  margin: 4px 0 22px; border-radius: 12px; background: var(--surface); min-width: 0;
+  border: 2px solid var(--edge, var(--border)); box-shadow: 5px 5px 0 var(--shadow, transparent);
+}
+.dl-hours summary { cursor: pointer; list-style: none; border-radius: 10px; }
+.dl-hours summary::-webkit-details-marker { display: none; }
+.dl-hours summary:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.dl-hours summary::after {
+  content: "Show"; margin-left: auto; flex: none; color: var(--muted); font-size: 13px; font-weight: 600; white-space: nowrap;
+}
+.dl-hours[open] > summary::after, .dl-hour[open] > summary::after { content: "Hide"; }
+.dl-hours > summary { display: flex; align-items: baseline; gap: 10px; padding: 12px 18px; }
+.dl-hours-title { font-weight: 700; font-size: 17px; }
+.dl-hours-n { color: var(--muted); font-size: 14px; }
+.dl-hour { border-top: 1px solid var(--border); }
+.dl-hour > summary { display: flex; align-items: baseline; gap: 4px 16px; padding: 11px 18px; }
+.dl-hours summary:hover::after, .dl-hour > summary:hover .dl-hour-head { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
+.dl-hour-time { flex: 0 0 8em; color: var(--text); font-weight: 700; font-size: 15px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.dl-hour-head { min-width: 0; color: var(--dl-text-soft); font-size: 15.5px; line-height: 1.45; overflow-wrap: anywhere; }
+.dl-hour[open] > summary .dl-hour-head { color: var(--text); font-weight: 650; }
+.dl-hour-body { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 20px; align-items: start; padding: 2px 18px 20px; }
+.dl-hour-text { min-width: 0; }
+.dl-hour-text:only-child { grid-column: 1 / -1; }
+.dl-hour-days { margin: 0 0 8px; color: var(--muted); font-size: 13.5px; }
+.dl-hour .dl-recap { font-size: 15.5px; line-height: 1.65; }
+.dl-hour-facts { margin: 14px 0 0; display: grid; gap: 5px; }
+.dl-hour-facts div { display: grid; grid-template-columns: 9.5em minmax(0, 1fr); gap: 2px 12px; font-size: 14.5px; line-height: 1.5; font-variant-numeric: tabular-nums; }
+.dl-hour-facts dt { color: var(--muted); }
+.dl-hour-facts dd { margin: 0; color: var(--text); overflow-wrap: anywhere; }
+.dl-hour-facts .dl-up, .dl-hour-facts .dl-down { font-weight: 600; white-space: nowrap; }
+.dl-hour-facts .dl-per { color: var(--muted); }
+.dl-hour-photo { display: block; border-radius: 10px; overflow: hidden; border: 2px solid var(--edge, var(--border)); background: #000; }
+.dl-hour-photo:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.dl-hour-photo img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+
 /* What changed, and the goals */
 .dl-details { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; }
 .dl-block { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 18px 16px; min-width: 0; }
@@ -135,6 +171,13 @@
   .dl-block { padding: 12px 14px 14px; }
   .dl-rates li { gap: 10px; font-size: 14.5px; }
   .dl-recap { font-size: 16px; }
+  .dl-hours > summary { padding: 11px 14px; }
+  .dl-hour > summary { flex-wrap: wrap; padding: 11px 14px; }
+  .dl-hour-time { flex: 0 0 auto; }
+  .dl-hour > summary::after { order: 1; }
+  .dl-hour-head { order: 2; flex-basis: 100%; }
+  .dl-hour-body { grid-template-columns: minmax(0, 1fr); gap: 14px; padding: 2px 14px 16px; }
+  .dl-hour-facts div { grid-template-columns: 8.5em minmax(0, 1fr); font-size: 14px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .dl-photo img { transition: none; }
