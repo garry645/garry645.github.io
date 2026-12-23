@@ -1,6 +1,166 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 90,
+  "from": 86,
+  "date": "2026-12-22",
+  "hour": 19,
+  "caption": "Faster belts paid for, and a Screw Hall on the drawing board."
+ },
+ {
+  "run": "sonnet-5-6",
+  "day": 85,
+  "from": 81,
+  "date": "2026-12-22",
+  "hour": 18,
+  "caption": "Claude fixes the engine line, raises walls and finds a frame shortage."
+ },
+ {
+  "run": "sonnet-5-6",
+  "day": 80,
+  "from": 76,
+  "date": "2026-12-22",
+  "hour": 17,
+  "caption": "Adaptive Control Units done, their line removed, a screw fix planned."
+ },
+ {
+  "run": "sonnet-5-6",
+  "day": 75,
+  "from": 72,
+  "date": "2026-12-22",
+  "hour": 16,
+  "caption": "More plastic, a chainsaw, and a plan to tear down for engines."
+ },
+ {
+  "run": "sonnet-5-6",
+  "day": 71,
+  "from": 67,
+  "date": "2026-12-22",
+  "hour": 15,
+  "caption": "More coal power, tidier belts and a new Dispatch warehouse."
+ },
+ {
+  "run": "sonnet-5-6",
+  "day": 66,
+  "from": 62,
+  "date": "2026-12-22",
+  "hour": 14,
+  "caption": "New roofs, a copper cable loft and more coal power for Claude."
+ },
+ {
+  "run": "sonnet-5-6",
+  "day": 61,
+  "from": 57,
+  "date": "2026-12-22",
+  "hour": 13,
+  "caption": "Adaptive Control Units reach the Space Elevator; new plate shop."
+ },
+ {
+  "run": "sonnet-5-6",
+  "day": 56,
+  "from": 53,
+  "date": "2026-12-22",
+  "hour": 12,
+  "caption": "First Computers and Heavy Modular Frames roll off Claude's lines."
+ },
+ {
+  "run": "sonnet-5-6",
+  "day": 52,
+  "from": 51,
+  "date": "2026-12-22",
+  "hour": 11,
+  "caption": "New coal generators fire up, but the plastic belt has to wait."
+ },
+ {
+  "run": "sonnet-5-6",
+  "day": 50,
+  "from": 48,
+  "date": "2026-12-22",
+  "hour": 10,
+  "caption": "First Modular Engine in production as Claude feeds the Manufacturer."
+ },
+ {
+  "run": "sonnet-5-6",
+  "day": 47,
+  "from": 46,
+  "date": "2026-12-22",
+  "hour": 9,
+  "caption": "Three milestones paid and a rubber viaduct to the oil town."
+ },
+ {
+  "run": "sonnet-5-6",
+  "day": 45,
+  "from": 42,
+  "date": "2026-12-22",
+  "hour": 8,
+  "caption": "Claude lays the way to a new Modular Engine hall."
+ },
+ {
+  "run": "sonnet-5-6",
+  "day": 41,
+  "from": 40,
+  "date": "2026-12-22",
+  "hour": 7,
+  "caption": "Claude unlocks trains and gets its first oil refineries running."
+ },
+ {
+  "run": "sonnet-5-6",
+  "day": 39,
+  "from": 37,
+  "date": "2026-12-22",
+  "hour": 6,
+  "caption": "Phase 2 goes up, oil unlocks, and frame building expands."
+ },
+ {
+  "run": "sonnet-5-6",
+  "day": 36,
+  "from": 33,
+  "date": "2026-12-22",
+  "hour": 5,
+  "caption": "Claude moves the stator upstairs and builds the Motor House."
+ },
+ {
+  "run": "sonnet-5-6",
+  "day": 32,
+  "from": 30,
+  "date": "2026-12-22",
+  "hour": 4,
+  "caption": "Faster belts, more coal power and a quicker Versatile Framework line."
+ },
+ {
+  "run": "sonnet-5-6",
+  "day": 29,
+  "from": 26,
+  "date": "2026-12-22",
+  "hour": 3,
+  "caption": "Claude gets a new West Works running on northern iron."
+ },
+ {
+  "run": "sonnet-5-6",
+  "day": 25,
+  "from": 22,
+  "date": "2026-12-22",
+  "hour": 2,
+  "caption": "Faster coal belt gets Claude's steel foundries running full."
+ },
+ {
+  "run": "sonnet-5-6",
+  "day": 21,
+  "from": 19,
+  "date": "2026-12-22",
+  "hour": 1,
+  "caption": "Works West goes up and the Blueprint Designer is unlocked."
+ },
+ {
+  "run": "sonnet-5-6",
+  "day": 18,
+  "from": 17,
+  "date": "2026-12-22",
+  "hour": 0,
+  "caption": "Steel hall roofed, and a new Motor factory planned out west."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 15,
   "from": 14,
   "date": "2026-12-21",
