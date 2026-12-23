@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 138,
+  "from": 134,
+  "date": "2026-12-23",
+  "hour": 7,
+  "caption": "New copper and iron works rise, then a rethink on computers."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 133,
   "from": 129,
   "date": "2026-12-23",
