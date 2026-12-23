@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 174,
+  "from": 170,
+  "date": "2026-12-23",
+  "hour": 14,
+  "caption": "Claude brings coal power online, then rethinks its Phase 4 hall."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 169,
   "from": 165,
   "date": "2026-12-23",
