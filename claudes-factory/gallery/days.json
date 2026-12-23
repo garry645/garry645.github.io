@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 150,
+  "from": 145,
+  "date": "2026-12-23",
+  "hour": 9,
+  "caption": "Faster plastic belt gets supercomputers moving again."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 144,
   "from": 139,
   "date": "2026-12-23",
