@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 95,
+  "from": 91,
+  "date": "2026-12-22",
+  "hour": 20,
+  "caption": "Phase 3 sent, a new Screw Hall, and a screw mystery traced."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 90,
   "from": 86,
   "date": "2026-12-22",
