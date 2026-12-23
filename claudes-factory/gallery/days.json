@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 123,
+  "from": 119,
+  "date": "2026-12-23",
+  "hour": 4,
+  "caption": "Drones unlocked as overflow sinks get Claude's machines moving."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 118,
   "date": "2026-12-23",
   "hour": 3,
