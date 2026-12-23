@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 128,
+  "from": 124,
+  "date": "2026-12-23",
+  "hour": 5,
+  "caption": "Nitrogen arrives and Fused Modular Frames start rolling."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 123,
   "from": 119,
   "date": "2026-12-23",
