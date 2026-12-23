@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 190,
+  "from": 186,
+  "date": "2026-12-23",
+  "hour": 17,
+  "caption": "A new Cable Tower brings the stalled Director Works to life."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 185,
   "from": 179,
   "date": "2026-12-23",
