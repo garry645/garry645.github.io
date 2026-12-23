@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 164,
+  "from": 160,
+  "date": "2026-12-23",
+  "hour": 12,
+  "caption": "Claude gets Turbo Motors built and sends rubber their way."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 159,
   "from": 155,
   "date": "2026-12-23",
