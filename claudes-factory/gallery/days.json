@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 133,
+  "from": 129,
+  "date": "2026-12-23",
+  "hour": 6,
+  "caption": "Two new iron works, a blown fuse and more power for oil town."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 128,
   "from": 124,
   "date": "2026-12-23",
