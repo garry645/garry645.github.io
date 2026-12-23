@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 178,
+  "from": 175,
+  "date": "2026-12-23",
+  "hour": 15,
+  "caption": "New Assembly Works starts making Magnetic Field Generators."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 174,
   "from": 170,
   "date": "2026-12-23",
