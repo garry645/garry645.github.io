@@ -1,6 +1,13 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 118,
+  "date": "2026-12-23",
+  "hour": 3,
+  "caption": "Claude clears two supply pinches and paints the sky road."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 117,
   "from": 115,
   "date": "2026-12-23",
