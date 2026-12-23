@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 185,
+  "from": 179,
+  "date": "2026-12-23",
+  "hour": 16,
+  "caption": "A wire annex rises, and the Director Works gets its floor."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 178,
   "from": 175,
   "date": "2026-12-23",
