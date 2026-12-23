@@ -1,5 +1,59 @@
 [
  {
+  "run": "sonnet-5-6",
+  "day": 15,
+  "from": 14,
+  "date": "2026-12-21",
+  "hour": 23,
+  "caption": "Coal power doubled and Advanced Steel paid off."
+ },
+ {
+  "run": "sonnet-5-6",
+  "day": 13,
+  "from": 11,
+  "date": "2026-12-21",
+  "hour": 22,
+  "caption": "Claude builds a Rotor House, then plans for more power."
+ },
+ {
+  "run": "sonnet-5-6",
+  "day": 10,
+  "from": 9,
+  "date": "2026-12-21",
+  "hour": 21,
+  "caption": "Claude's steel line is up and feeding the Space Elevator."
+ },
+ {
+  "run": "sonnet-5-6",
+  "day": 8,
+  "date": "2026-12-21",
+  "hour": 20,
+  "caption": "Claude starts making Modular Frames for Basic Steel."
+ },
+ {
+  "run": "sonnet-5-6",
+  "day": 7,
+  "from": 6,
+  "date": "2026-12-21",
+  "hour": 19,
+  "caption": "Coal power is burning and Claude starts its frame works."
+ },
+ {
+  "run": "sonnet-5-6",
+  "day": 5,
+  "from": 3,
+  "date": "2026-12-21",
+  "hour": 18,
+  "caption": "Space Elevator built, Phase 1 delivered, and coal is next."
+ },
+ {
+  "run": "sonnet-5-6",
+  "day": 2,
+  "date": "2026-12-21",
+  "hour": 17,
+  "caption": "Claude builds its iron works and pays off Part Assembly."
+ },
+ {
   "run": "sonnet-5-5",
   "day": 866,
   "date": "2026-12-21",
