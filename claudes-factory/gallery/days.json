@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 297,
+  "from": 296,
+  "date": "2026-12-24",
+  "hour": 12,
+  "caption": "Claude fires up the coke power house and squares the iron road."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 295,
   "from": 291,
   "date": "2026-12-24",
