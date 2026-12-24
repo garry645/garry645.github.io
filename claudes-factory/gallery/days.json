@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 250,
+  "from": 245,
+  "date": "2026-12-24",
+  "hour": 4,
+  "caption": "Oil trunk upgraded, and a twin beam assembler finally fits."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 244,
   "from": 240,
   "date": "2026-12-24",
