@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 262,
+  "from": 257,
+  "date": "2026-12-24",
+  "hour": 6,
+  "caption": "A wider aluminium works rises, but it's still hungry for coal."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 256,
   "from": 251,
   "date": "2026-12-24",
