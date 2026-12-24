@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 295,
+  "from": 291,
+  "date": "2026-12-24",
+  "hour": 11,
+  "caption": "Steel gets its coal, and a new power house rises on the sea."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 290,
   "from": 284,
   "date": "2026-12-24",
