@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 203,
+  "from": 199,
+  "date": "2026-12-23",
+  "hour": 20,
+  "caption": "Plastic Hall finished, more iron for steel, and a new plan."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 198,
   "from": 195,
   "date": "2026-12-23",
