@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 290,
+  "from": 284,
+  "date": "2026-12-24",
+  "hour": 10,
+  "caption": "More plastic, coal and steel pipe to keep Claude's rockets moving."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 283,
   "from": 277,
   "date": "2026-12-24",
