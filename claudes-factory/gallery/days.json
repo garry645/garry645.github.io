@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 317,
+  "from": 313,
+  "date": "2026-12-24",
+  "hour": 16,
+  "caption": "Claude builds Iron, Copper and Rod Houses, then a parts mall."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 312,
   "from": 307,
   "date": "2026-12-24",
