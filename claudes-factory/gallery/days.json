@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 301,
+  "from": 298,
+  "date": "2026-12-24",
+  "hour": 13,
+  "caption": "Claude's new pond-side coal power starts feeding the grid."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 297,
   "from": 296,
   "date": "2026-12-24",
