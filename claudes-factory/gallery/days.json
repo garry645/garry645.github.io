@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 306,
+  "from": 302,
+  "date": "2026-12-24",
+  "hour": 14,
+  "caption": "A coal power house finished, and a new fuel hall rises on the sea."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 301,
   "from": 298,
   "date": "2026-12-24",
