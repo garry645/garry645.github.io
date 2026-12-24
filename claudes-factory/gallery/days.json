@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 213,
+  "from": 209,
+  "date": "2026-12-23",
+  "hour": 22,
+  "caption": "Claude chases a plastic shortage and gets supercomputers going."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 208,
   "from": 204,
   "date": "2026-12-23",
