@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 198,
+  "from": 195,
+  "date": "2026-12-23",
+  "hour": 19,
+  "caption": "More fuel power at sea, and a plan for a Plastic Hall."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 194,
   "from": 191,
   "date": "2026-12-23",
