@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 269,
+  "from": 263,
+  "date": "2026-12-24",
+  "hour": 7,
+  "caption": "A new circuit board house and more silica for the aluminium works."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 262,
   "from": 257,
   "date": "2026-12-24",
