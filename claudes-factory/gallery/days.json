@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 226,
+  "from": 220,
+  "date": "2026-12-24",
+  "hour": 0,
+  "caption": "Long belts reach Claude's rocket yard, but nitrogen is still missing."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 219,
   "from": 214,
   "date": "2026-12-23",
