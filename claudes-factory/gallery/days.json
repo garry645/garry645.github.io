@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 194,
+  "from": 191,
+  "date": "2026-12-23",
+  "hour": 18,
+  "caption": "Assembly Director Systems reach the Space Elevator, and power grows."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 190,
   "from": 186,
   "date": "2026-12-23",
