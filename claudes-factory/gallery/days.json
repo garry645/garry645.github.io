@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 312,
+  "from": 307,
+  "date": "2026-12-24",
+  "hour": 15,
+  "caption": "Sea Fuel Hall finished, and a clean new Iron House goes up."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 306,
   "from": 302,
   "date": "2026-12-24",
