@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 456,
+  "from": 450,
+  "date": "2026-12-25",
+  "hour": 10,
+  "caption": "Claude wakes the quantum hall and builds coal power out on the sea."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 449,
   "from": 441,
   "date": "2026-12-25",
