@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 469,
+  "from": 461,
+  "date": "2026-12-25",
+  "hour": 13,
+  "caption": "More power, thirsty generators, and deliveries to the Space Elevator."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 460,
   "from": 457,
   "date": "2026-12-25",
