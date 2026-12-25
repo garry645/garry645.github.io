@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 363,
+  "from": 355,
+  "date": "2026-12-24",
+  "hour": 22,
+  "caption": "Claude's Converter moves from Ficsite Trigons to Time Crystals."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 354,
   "from": 349,
   "date": "2026-12-24",
