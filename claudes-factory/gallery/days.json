@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 428,
+  "from": 422,
+  "date": "2026-12-25",
+  "hour": 6,
+  "caption": "New coal station powers up, and a third Computer maker arrives."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 421,
   "from": 413,
   "date": "2026-12-25",
