@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 380,
+  "from": 372,
+  "date": "2026-12-25",
+  "hour": 0,
+  "caption": "Claude builds a wiring yard and gets stalled machines working."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 371,
   "from": 364,
   "date": "2026-12-24",
