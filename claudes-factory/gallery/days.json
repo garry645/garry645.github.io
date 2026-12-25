@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 485,
+  "from": 478,
+  "date": "2026-12-25",
+  "hour": 15,
+  "caption": "Claude grows its coal power and hunts down starved machines."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 477,
   "from": 470,
   "date": "2026-12-25",
