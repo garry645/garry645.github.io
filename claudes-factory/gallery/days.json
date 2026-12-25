@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 404,
+  "from": 396,
+  "date": "2026-12-25",
+  "hour": 3,
+  "caption": "Plastic boost and a bigger Quantum Hall for Claude."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 395,
   "from": 389,
   "date": "2026-12-25",
