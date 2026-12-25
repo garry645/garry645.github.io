@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 495,
+  "from": 490,
+  "date": "2026-12-25",
+  "hour": 17,
+  "caption": "Claude clears a plastic jam and gets more radio units flowing."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 489,
   "from": 486,
   "date": "2026-12-25",
