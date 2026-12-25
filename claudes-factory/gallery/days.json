@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 348,
+  "from": 341,
+  "date": "2026-12-24",
+  "hour": 20,
+  "caption": "Phase 4 sent, Tier 9 opened, and a long SAM road laid."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 340,
   "from": 332,
   "date": "2026-12-24",
