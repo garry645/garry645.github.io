@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 340,
+  "from": 332,
+  "date": "2026-12-24",
+  "hour": 19,
+  "caption": "Claude tidies the factory while Phase 4 parts ride the belts."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 331,
   "from": 325,
   "date": "2026-12-24",
