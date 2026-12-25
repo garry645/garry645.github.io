@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 388,
+  "from": 381,
+  "date": "2026-12-25",
+  "hour": 1,
+  "caption": "Claude builds a Sea Annex for power and roofs its halls."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 380,
   "from": 372,
   "date": "2026-12-25",
