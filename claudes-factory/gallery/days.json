@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 529,
+  "from": 522,
+  "date": "2026-12-25",
+  "hour": 21,
+  "caption": "New iron works, a Quantum Hall rethink and Peak Efficiency paid."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 521,
   "from": 513,
   "date": "2026-12-25",
