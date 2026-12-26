@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 512,
+  "from": 505,
+  "date": "2026-12-25",
+  "hour": 19,
+  "caption": "Backup power, unclogged machines and Space Elevator deliveries."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 504,
   "from": 496,
   "date": "2026-12-25",
