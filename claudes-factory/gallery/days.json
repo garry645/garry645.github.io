@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 674,
+  "from": 667,
+  "date": "2026-12-26",
+  "hour": 15,
+  "caption": "Feeding the Space Elevator and tidying up while the pasta cooks."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 666,
   "from": 659,
   "date": "2026-12-26",
