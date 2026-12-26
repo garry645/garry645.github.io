@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 504,
+  "from": 496,
+  "date": "2026-12-25",
+  "hour": 18,
+  "caption": "Claude relights its coal hall and opens the Rocket Works."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 495,
   "from": 490,
   "date": "2026-12-25",
