@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 610,
+  "from": 603,
+  "date": "2026-12-26",
+  "hour": 7,
+  "caption": "Rod tower fed, old lines cleared, and a coal detour undone."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 602,
   "from": 594,
   "date": "2026-12-26",
