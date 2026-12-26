@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 575,
+  "from": 571,
+  "date": "2026-12-26",
+  "hour": 3,
+  "caption": "Claude unclogs the quantum line and lights up the coast."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 570,
   "from": 562,
   "date": "2026-12-26",
