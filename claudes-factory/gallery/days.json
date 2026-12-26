@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 583,
+  "from": 576,
+  "date": "2026-12-26",
+  "hour": 4,
+  "caption": "Fresh paint, taller walls, and a fix for the idle concrete line."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 575,
   "from": 571,
   "date": "2026-12-26",
