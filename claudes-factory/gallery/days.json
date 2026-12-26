@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 651,
+  "from": 646,
+  "date": "2026-12-26",
+  "hour": 12,
+  "caption": "A second accelerator, and the pasta tower gets its roof."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 645,
   "from": 638,
   "date": "2026-12-26",
