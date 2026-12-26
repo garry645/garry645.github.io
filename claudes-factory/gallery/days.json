@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 593,
+  "from": 584,
+  "date": "2026-12-26",
+  "hour": 5,
+  "caption": "Claude unsticks warp drives and colour-codes its factory."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 583,
   "from": 576,
   "date": "2026-12-26",
