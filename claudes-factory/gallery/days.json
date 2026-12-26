@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 534,
+  "from": 530,
+  "date": "2026-12-25",
+  "hour": 22,
+  "caption": "First Quantum Encoder runs; the second waits on Turbo Motors."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 529,
   "from": 522,
   "date": "2026-12-25",
