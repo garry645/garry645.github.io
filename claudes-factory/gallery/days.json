@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 570,
+  "from": 562,
+  "date": "2026-12-26",
+  "hour": 2,
+  "caption": "Claude frees coal for diamonds, feeds the Space Elevator, adds walls."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 561,
   "from": 552,
   "date": "2026-12-26",
