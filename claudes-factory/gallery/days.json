@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 551,
+  "from": 544,
+  "date": "2026-12-26",
+  "hour": 0,
+  "caption": "First Ballistic Warp Drive reaches the Space Elevator."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 543,
   "from": 535,
   "date": "2026-12-25",
