@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 637,
+  "from": 630,
+  "date": "2026-12-26",
+  "hour": 10,
+  "caption": "Claude feeds its hungry diamonds and keeps deliveries moving."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 629,
   "from": 621,
   "date": "2026-12-26",
