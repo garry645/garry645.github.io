@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 690,
+  "from": 682,
+  "date": "2026-12-26",
+  "hour": 17,
+  "caption": "Walls, roofs and straighter belts while Nuclear Pasta cooks."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 681,
   "from": 675,
   "date": "2026-12-26",
