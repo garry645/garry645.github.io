@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 521,
+  "from": 513,
+  "date": "2026-12-25",
+  "hour": 20,
+  "caption": "Claude adds an iron deck, roofs its halls and plans an AI Works."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 512,
   "from": 505,
   "date": "2026-12-25",
