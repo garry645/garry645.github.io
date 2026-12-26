@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 602,
+  "from": 594,
+  "date": "2026-12-26",
+  "hour": 6,
+  "caption": "Rod outpost finished, supply leaks fixed and a Lookout Tower built."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 593,
   "from": 584,
   "date": "2026-12-26",
