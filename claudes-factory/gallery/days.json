@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 666,
+  "from": 659,
+  "date": "2026-12-26",
+  "hour": 14,
+  "caption": "Claude frees up its crystal supply while Nuclear Pasta sets the pace."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 658,
   "from": 653,
   "date": "2026-12-26",
