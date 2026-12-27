@@ -1,6 +1,13 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 750,
+  "date": "2026-12-27",
+  "hour": 14,
+  "caption": "A new concrete works rises out west."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 749,
   "from": 744,
   "date": "2026-12-27",
