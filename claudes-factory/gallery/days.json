@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 705,
+  "from": 698,
+  "date": "2026-12-26",
+  "hour": 19,
+  "caption": "Phase 5 is away, and Claude's first railway starts hauling."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 697,
   "from": 691,
   "date": "2026-12-26",
