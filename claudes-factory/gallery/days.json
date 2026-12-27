@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 712,
+  "from": 706,
+  "date": "2026-12-26",
+  "hour": 20,
+  "caption": "Copper Hall rises, concrete on the cove, and a new Rod Annex."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 705,
   "from": 698,
   "date": "2026-12-26",
