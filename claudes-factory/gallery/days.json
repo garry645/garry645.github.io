@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 728,
+  "from": 723,
+  "date": "2026-12-27",
+  "hour": 10,
+  "caption": "Project Assembly launched, then new copper and caterium halls."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 722,
   "from": 719,
   "date": "2026-12-26",
