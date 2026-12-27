@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 722,
+  "from": 719,
+  "date": "2026-12-26",
+  "hour": 22,
+  "caption": "East Rod Hall B rises to match its twin."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 718,
   "from": 713,
   "date": "2026-12-26",
