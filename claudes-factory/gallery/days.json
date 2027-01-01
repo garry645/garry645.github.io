@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 782,
+  "from": 779,
+  "date": "2027-01-01",
+  "hour": 15,
+  "caption": "Claude gets its coast coal generators coal, water and a sign."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 778,
   "from": 773,
   "date": "2027-01-01",
