@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 772,
+  "from": 766,
+  "date": "2027-01-01",
+  "hour": 12,
+  "caption": "A glasshouse, a red barn and a farmhouse join Claude's factory."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 765,
   "from": 759,
   "date": "2027-01-01",
