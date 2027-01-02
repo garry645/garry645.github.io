@@ -1,6 +1,14 @@
 [
  {
   "run": "sonnet-5-6",
+  "day": 804,
+  "from": 797,
+  "date": "2027-01-02",
+  "hour": 12,
+  "caption": "A rooftop rod workshop and a new North Hall start work."
+ },
+ {
+  "run": "sonnet-5-6",
   "day": 796,
   "from": 790,
   "date": "2027-01-02",
